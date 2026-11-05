@@ -50,6 +50,7 @@
       "image": "https://vitrina.com.co/vitrina-og.png",
       "description": "Páginas para negocios pequeños: un solo lugar donde no se pierde lo que se publica en redes, con la ficha de Google, las redes y el WhatsApp del negocio en un mismo enlace.",
       "areaServed": { "@type": "Country", "name": "Colombia" },
+      "telephone": "+57 319 249 3401",
       "availableLanguage": "es"
     }
   ]
@@ -320,7 +321,7 @@ body.vt-quieto{overflow:hidden}
 <body>
 
 <header class="top"><div class="wrap">
-  <div class="mono">Vitrina · páginas para negocios que venden todos los días</div>
+  <p class="mono">Vitrina · páginas web para negocios pequeños en Colombia</p>
   <h1>Su negocio, donde lo buscan</h1>
   <p class="sub">Lo buscan en Google Maps, en Instagram, en TikTok. Si no aparece bien, no existe.</p>
 </div></header>
@@ -415,7 +416,7 @@ body.vt-quieto{overflow:hidden}
         <li>Reseñas visibles y llamado a dejar la suya</li>
         <li>Botón de llamada además del WhatsApp</li>
       </ul>
-      <a class="abrir ev" data-ev="demo_patitas_felices" href="patitas-felices.html">Abrir la demo completa</a>
+      <a class="abrir ev" data-ev="demo_patitas_felices" href="pagina-web-veterinaria.html">Ver ejemplo: página web para veterinaria</a>
     </div>
   </details>
   <details class="demo" data-puerta="A">
@@ -433,7 +434,7 @@ body.vt-quieto{overflow:hidden}
         <li>Qué hay cerca, para el que no conoce el pueblo</li>
         <li>Aviso claro: solicitud no es reserva</li>
       </ul>
-      <a class="abrir ev" data-ev="demo_la_alameda" href="la-alameda.html">Abrir la demo completa</a>
+      <a class="abrir ev" data-ev="demo_la_alameda" href="pagina-web-hotel.html">Ver ejemplo: página web para hotel</a>
     </div>
   </details>
   <details class="demo" data-puerta="A">
@@ -451,7 +452,7 @@ body.vt-quieto{overflow:hidden}
         <li>Lo que no se cobra aparte, en lista</li>
         <li>Reseñas de eventos ya realizados</li>
       </ul>
-      <a class="abrir ev" data-ev="demo_el_naranjal" href="el-naranjal.html">Abrir la demo completa</a>
+      <a class="abrir ev" data-ev="demo_el_naranjal" href="pagina-web-finca-de-eventos.html">Ver ejemplo: página web para hacienda de eventos</a>
     </div>
   </details>
   <details class="demo" data-puerta="A">
@@ -469,7 +470,7 @@ body.vt-quieto{overflow:hidden}
         <li>Afiliación a Fedequinas a la vista</li>
         <li>WhatsApp distinto por cada ejemplar</li>
       </ul>
-      <a class="abrir ev" data-ev="demo_criadero_el_alto" href="criadero-el-alto.html">Abrir la demo completa</a>
+      <a class="abrir ev" data-ev="demo_criadero_el_alto" href="pagina-web-criadero-de-caballos.html">Ver ejemplo: página web para criadero de caballos</a>
     </div>
   </details>
   <details class="demo" data-puerta="A">
@@ -487,7 +488,7 @@ body.vt-quieto{overflow:hidden}
         <li>Reproductores y hembras con su ficha</li>
         <li>Despacho de genética a todo el país</li>
       </ul>
-      <a class="abrir ev" data-ev="demo_ganaderia_la_esperanza" href="ganaderia-la-esperanza.html">Abrir la demo completa</a>
+      <a class="abrir ev" data-ev="demo_ganaderia_la_esperanza" href="pagina-web-ganaderia.html">Ver ejemplo: página web para ganadería</a>
     </div>
   </details>
   <details class="demo" data-puerta="A">
@@ -505,7 +506,7 @@ body.vt-quieto{overflow:hidden}
         <li>Matrícula de arrendador a la vista</li>
         <li>WhatsApp distinto por cada inmueble</li>
       </ul>
-      <a class="abrir ev" data-ev="demo_inmobiliaria_los_cedros" href="inmobiliaria-los-cedros.html">Abrir la demo completa</a>
+      <a class="abrir ev" data-ev="demo_inmobiliaria_los_cedros" href="pagina-web-inmobiliaria.html">Ver ejemplo: página web para inmobiliaria</a>
     </div>
   </details>
 
@@ -524,7 +525,7 @@ body.vt-quieto{overflow:hidden}
         <li>La cara de quien hace el examen</li>
         <li>Ficha de Google con las reseñas a la vista</li>
       </ul>
-      <a class="abrir ev" data-ev="demo_optica" href="optica-claridad.html">Abrir la demo completa</a>
+      <a class="abrir ev" data-ev="demo_optica" href="pagina-web-optica.html">Ver ejemplo: página web para óptica</a>
     </div>
   </details>
 
@@ -543,7 +544,7 @@ body.vt-quieto{overflow:hidden}
         <li>Plan de pagos por cuotas explicado</li>
         <li>Preguntas frecuentes que ahorran veinte mensajes</li>
       </ul>
-      <a class="abrir ev" data-ev="demo_dental" href="dental-el-roble.html">Abrir la demo completa</a>
+      <a class="abrir ev" data-ev="demo_dental" href="pagina-web-consultorio-odontologico.html">Ver ejemplo: página web para consultorio odontológico</a>
     </div>
   </details>
 
@@ -903,7 +904,19 @@ var MEDICION_GA = "G-RM3X2S880D";     // Vitrina · vitrina.com.co
   /* Enlace directo a una demo: index.html#demo=la-alameda */
   var h = location.hash.match(/^#demo=(.+)$/);
   if (h) {
-    var url = h[1] + '.html',
+    var ALIAS = {
+      'patitas-felices':'pagina-web-veterinaria',
+      'la-alameda':'pagina-web-hotel',
+      'el-naranjal':'pagina-web-finca-de-eventos',
+      'criadero-el-alto':'pagina-web-criadero-de-caballos',
+      'ganaderia-la-esperanza':'pagina-web-ganaderia',
+      'inmobiliaria-los-cedros':'pagina-web-inmobiliaria',
+      'optica-claridad':'pagina-web-optica',
+      'dental-el-roble':'pagina-web-consultorio-odontologico',
+      'crudo':'pagina-web-marca-de-ropa',
+      'mercado-la-cosecha':'pagina-web-fruver-domicilios'
+    };
+    var url = (ALIAS[h[1]] || h[1]) + '.html',
         a = document.querySelector('a.abrir[href="' + url + '"]');
     if (a) {
       var caja = a.closest('details'), h3 = caja ? caja.querySelector('h3') : null;
