@@ -122,16 +122,10 @@ details.faq .cuerpo{padding:0 16px 15px}
 <section class="paso"><div class="wrap">
   <div class="rotulo">4</div>
   <h2>¿Tiene dominio propio?</h2>
-  <div class="sub">La dirección de internet de su negocio. Puede empezar sin uno y ponerlo después.</div>
+  <div class="sub">La dirección de internet de su negocio, como sunegocio.com.co. Si no lo tiene, va incluido el primer año.</div>
   <div class="rejilla dos" id="dom"></div>
 </div></section>
 
-<section class="paso"><div class="wrap">
-  <div class="rotulo">5</div>
-  <h2>¿Cada cuánto va a mandar cambios?</h2>
-  <div class="sub">Usted manda lo que cambió y nosotros lo montamos. Sin contrato ni permanencia, y el mes que no mande nada, no se cobra.</div>
-  <div class="rejilla" id="plan"></div>
-</div></section>
 
 <section class="paso"><div class="wrap">
   <div id="resumen"></div>
@@ -142,7 +136,7 @@ details.faq .cuerpo{padding:0 16px 15px}
     <b>Una solicitud no es una reserva confirmada.</b> El visitante llena los datos y el mensaje le llega a su WhatsApp. Quien confirma la cita, la fecha o el pedido es usted, respondiendo. La página no aparta cupos ni bloquea agenda. Y el QR de pago es el suyo, el que ya usa: la plata le llega directo a su cuenta. No es carrito ni pasarela — eso es la tienda.
   </div>
   <div class="nota" id="aviso-dominio" hidden>
-    <b>El dominio no está incluido en el valor de arriba.</b> Se lo conseguimos y se lo dejamos conectado, pero lo que cuesta el dominio se le paga al registrador tal como es, sin margen nuestro. Son unos $60.000 al año para un punto com, y en el registrador que usamos ese precio no sube en la renovación.
+    <b>El dominio va incluido el primer año.</b> Se lo registramos a nombre de su negocio y se lo dejamos conectado. Desde el segundo año entra en la renovación anual.
   </div>
   <div class="nota" id="aviso-otro" hidden>
     <b>Su negocio no está en la lista.</b> El valor de arriba es la referencia de una página completa. Escríbanos y lo ajustamos a lo que usted hace: puede quedar en menos.
@@ -156,8 +150,16 @@ details.faq .cuerpo{padding:0 16px 15px}
 
   <h3 class="faqtit">Preguntas frecuentes</h3>
   <details class="faq">
-    <summary>¿Qué es una sección de trabajo?</summary>
-    <div class="cuerpo">Un envío suyo con lo que haya cambiado: fotos, precios, disponibilidad, números y enlaces. No importa si manda una cosa o seis, importa que llegue junto. Lo que no entra son los títulos y las descripciones de sus servicios: no por costo, sino porque son los que Google ya leyó, y reescribirlos cada mes hace que el negocio empiece de cero cada mes. Eso se revisa una vez al año o cuando el negocio cambie de verdad. Y si necesita una sección que no existe, eso es desarrollo y se cotiza aparte.</div>
+    <summary>¿Por qué no cobran mensualidad?</summary>
+    <div class="cuerpo">Muchas páginas cobran mantenimiento cada mes porque su tecnología lo necesita: actualizaciones, parches de seguridad y copias de respaldo. La suya es una página estática, rápida y sin piezas que parchar, así que no necesita ese mantenimiento. Se paga una vez.</div>
+  </details>
+  <details class="faq">
+    <summary>¿Qué es el autogestionador y cuánto cuesta?</summary>
+    <div class="cuerpo">Es un panel donde usted mismo, desde el celular, cambia textos, fotos, precios, horarios y enlaces de redes, y sube fotos nuevas, sin depender de nadie. Va <b>incluido en la renovación anual</b>: no se paga aparte ni cada mes. Puede manejar hasta la cantidad de productos que eligió: <b>hasta 19 en el plan inicial</b>, o hasta 30 si eligió el siguiente. Lo que no hace es crear secciones nuevas ni cambiar el diseño, para que la página no se dañe.</div>
+  </details>
+  <details class="faq">
+    <summary>¿Y si necesito algo que el autogestionador no hace?</summary>
+    <div class="cuerpo">Más productos de los que eligió, una sección nueva, un cambio de diseño o una función que no existe en su página se hacen como trabajo nuevo, con un valor a convenir que se acuerda antes de empezar. Sin contrato ni permanencia. Un consejo: los títulos y las descripciones de sus servicios conviene dejarlos quietos, porque son los que Google ya leyó.</div>
   </details>
   <details class="faq">
     <summary>¿Los videos se guardan en la página?</summary>
@@ -172,7 +174,7 @@ details.faq .cuerpo{padding:0 16px 15px}
 <div class="total"><div class="wrap">
   <div class="cifras">
     <div class="cifra"><small>Pago único</small><strong id="unico">—</strong></div>
-    <div class="cifra"><small>Cada mes</small><strong id="mensual">—</strong></div>
+    <div class="cifra"><small>Cada mes</small><strong>Sin cuota</strong></div>
   </div>
   <button class="enviar" id="enviar" type="button">Enviar mi cotización por WhatsApp</button>
 </div></div>
@@ -198,7 +200,7 @@ details.faq .cuerpo{padding:0 16px 15px}
   ];
 
   var TAMANO = [
-    {id:"t1", n:"Hasta 12",  d:"Lo usual en un consultorio o un hotel", v:0,      fichas:12},
+    {id:"t1", n:"Hasta 19",  d:"Lo usual en un consultorio o un hotel", v:0,      fichas:19},
     {id:"t2", n:"Hasta 30",  d:"Catálogos largos",                      v:90000,  fichas:30},
     {id:"t3", n:"Más de 30", d:"Se revisa con usted",                   v:180000, fichas:60}
   ];
@@ -242,23 +244,22 @@ details.faq .cuerpo{padding:0 16px 15px}
             "Sus videos traídos desde su canal de YouTube o TikTok, mostrados por ítem"]}
   ];
 
-  var PLANES = [
-    {id:"p0", n:"No por ahora", v:0,     d:"Usted verá después"},
-    {id:"p1", n:"Una sección al mes", v:50000,  d:"Cambia poco"},
-    {id:"p2", n:"Dos al mes", v:90000,  d:"Cambia seguido"},
-    {id:"p4", n:"Una por semana", v:150000, d:"Precios o surtido que se mueven"}
-  ];
+  // Sin cuota mensual: la página es estática y no necesita mantenimiento.
+  // Los cambios se cotizan uno a uno, cuando el cliente los pide.
+  var PLANES = [{id:"p0", n:"Sin cuota mensual", v:0}];
 
   // El dominio no se cobra: se conecta. Si lo conseguimos nosotros, el cliente
   // le paga al registrador lo que cuesta, sin margen encima.
   var DOMINIO = [
-    {id:"d0", n:"Ya lo tengo o lo compro yo", v:0,
+    {id:"d0", n:"Ya lo tengo", v:0,
      d:"Lo conectamos y dejamos el certificado andando, sin costo"},
     {id:"d1", n:"Que lo consigan ustedes", v:0,
-     d:"Al costo del registrador. No entra en este valor"}
+     d:"Incluido el primer año, a nombre de su negocio"}
   ];
 
   var BASE = 590000;
+  var RENOVACION = 150000;   // dominio, página en línea y autogestionador, al año
+  var CORREO = 80000;        // correo corporativo adicional
   var pesos = function(n){ return "$" + n.toLocaleString("es-CO"); };
 
   function pinta(cont, nombre, lista, marcado){
@@ -275,7 +276,6 @@ details.faq .cuerpo{padding:0 16px 15px}
   pinta("tamano", "tam", TAMANO, 0);
   pinta("alcance", "alc", ALCANCE, 0);
   pinta("dom", "dom", DOMINIO, 0);
-  pinta("plan", "plan", PLANES, 0);
 
   // al escoger giro se mueve el punto de partida, una sola vez por escogencia
   document.getElementById("giros").addEventListener("change", function(ev){
@@ -304,7 +304,7 @@ details.faq .cuerpo{padding:0 16px 15px}
   }
 
   function calcular(){
-    var t = elegido("tam", TAMANO), a = elegido("alc", ALCANCE), p = elegido("plan", PLANES);
+    var t = elegido("tam", TAMANO), a = elegido("alc", ALCANCE), p = PLANES[0];
     var dm = elegido("dom", DOMINIO);
     var giro = document.querySelector('input[name="giro"]:checked');
 
@@ -328,7 +328,6 @@ details.faq .cuerpo{padding:0 16px 15px}
     if (sol) sol.hidden = (a.id !== "a2");
 
     document.getElementById("unico").textContent = pesos(unico);
-    document.getElementById("mensual").textContent = mensual ? pesos(mensual) : "$0";
 
     document.getElementById("resumen").innerHTML =
       '<h3>' + pesos(unico) + (mensual ? ' <span style="font-size:16px;color:var(--suave)">'
@@ -336,8 +335,9 @@ details.faq .cuerpo{padding:0 16px 15px}
       '<p class="lead">Montaje ' + pesos(BASE) +
       (unico > BASE ? ', más ' + pesos(unico - BASE) + ' de lo que agregó' : '') +
       '. Mitad al empezar y mitad al entregar. ' +
-      (mensual ? 'La actualización se factura mes vencido y se puede parar cuando quiera.'
-               : 'Sin cuota mensual.') + '</p>' +
+      'Sin cuota mensual.</p>' +
+      '<p class="lead"><b>Renovación anual: ' + pesos(RENOVACION) + '.</b> Dominio, página en línea y autogestionador un año más. ' +
+      'Correo corporativo, adicional: ' + pesos(CORREO) + '.</p>' +
       grupos.map(function(g, i){
         return (grupos.length > 1 ? '<div class="grupo"' +
                  (i ? ' style="margin-top:14px"' : '') + '>' + g.t + '</div>' : '') +
@@ -357,7 +357,8 @@ details.faq .cuerpo{padding:0 16px 15px}
     t += "Pago único: " + pesos(r.unico) + "\n";
     t += r.mensual
       ? "Actualización " + r.p.n.toLowerCase() + ": " + pesos(r.mensual) + "\n"
-      : "Sin plan mensual por ahora\n";
+      : "Sin cuota mensual\n";
+    t += "Renovación anual: " + pesos(RENOVACION) + " (dominio, página en línea y autogestionador)\n";
     t += "\nQuiero que me cuenten cómo seguimos.";
     return t;
   }
