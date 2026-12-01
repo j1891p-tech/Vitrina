@@ -77,6 +77,8 @@ h2{font-size:28px;margin-bottom:14px}
 .linea{display:flex;justify-content:space-between;gap:18px;padding:14px 0;border-bottom:1px solid var(--pastel)}
 .linea:last-child{border-bottom:0}
 .linea span:last-child{color:var(--acento);font-weight:600;white-space:nowrap}
+.linea > span:nth-of-type(2){color:var(--acento);font-weight:600;white-space:nowrap}
+.cierre .puntual{text-align:center}
 .linea small{display:block;color:var(--suave);font-size:13.5px}
 
 .cierre{background:var(--pastel);border-radius:22px;padding:32px 24px;text-align:center}
@@ -102,8 +104,29 @@ h2{font-size:28px;margin-bottom:14px}
 .guia-t{font-size:14px;color:var(--suave);margin:-6px 0 14px}
 .linea .porque{margin-top:6px}
 .linea{position:relative}
-.cierre .puntual{margin:16px 0 0;font-size:15px;color:var(--marcotxt)}
+.cierre .puntual{margin:16px auto 0;font-size:15px;color:var(--marcotxt)}
 .cierre .puntual a{display:inline;background:none;color:var(--acento);padding:0;border-radius:0;text-decoration:underline;font-weight:600}
+
+/* computador: lo de abajo solo se activa desde 1100 px; el celular queda igual */
+@media (min-width:1100px){
+  :root{--max:1180px}
+  body{font-size:17px}
+  .seccion{padding:56px 0}
+  h2{font-size:42px}
+  .apoyo{font-size:18px}
+  .top{padding:56px 0 30px}
+  .top h1{font-size:96px;max-width:16ch}
+  .top .sub{font-size:19px;max-width:46ch}
+  .precio-top b{font-size:28px}
+  body > section.seccion:nth-of-type(2),
+  body > section.seccion:nth-of-type(4){background:var(--pastel)}
+  .ej{padding:26px}
+  .ej h3{font-size:28px}
+  .incluye li{padding:16px 20px}
+  .tabla{max-width:760px}
+  .linea{font-size:18px;padding:18px 0}
+  .cierre{padding:56px 40px}
+}
 </style>
 </head>
 <body>

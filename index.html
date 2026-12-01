@@ -337,6 +337,54 @@ body.vt-quieto{overflow:hidden}
 .puntual{margin-top:14px;font-size:15.5px}
 .puntual a{color:var(--acento);font-weight:600}
 .precios-neg{margin:18px 0 14px}
+
+/* ─── computador ───────────────────────────────────────────────────
+   La página se diseñó para el celular y así se queda: todo lo de aquí
+   solo se activa en pantallas de 1100 px o más. En computador la columna
+   de 940 px dejaba media pantalla vacía y la página se veía liviana. */
+@media (min-width:1100px){
+  :root{--max:1180px}
+  body{font-size:17px}
+  .seccion{padding:64px 0}
+  h2{font-size:42px;margin-bottom:18px;max-width:22ch}
+  .rotulo{font-size:12.5px}
+  .apoyo{font-size:18px;max-width:56ch}
+
+  /* portada más grande y con aire */
+  .top{padding:56px 0 30px}
+  .top h1{font-size:104px;line-height:.92}
+  .top .sub{font-size:19px;max-width:46ch;margin-top:20px}
+  .mono{font-size:12.5px}
+
+  /* franjas de lado a lado para separar las secciones */
+  body > section.seccion:nth-of-type(2),
+  body > section.seccion:nth-of-type(4){background:var(--pastel)}
+  body > section.seccion:nth-of-type(2) .cifra,
+  body > section.seccion:nth-of-type(2) .continua{background:var(--carta)}
+  .cifra .dato{font-size:52px}
+
+  /* muestrario en dos columnas */
+  body > section.seccion:nth-of-type(3) > .wrap{display:grid;
+    grid-template-columns:1fr 1fr;column-gap:18px;align-items:start}
+  body > section.seccion:nth-of-type(3) > .wrap > :not(.demo){grid-column:1 / -1}
+  .demo{margin-bottom:18px}
+  .demo .adentro ul{grid-template-columns:1fr}
+
+  /* línea de tiempo: más grande */
+  .hito{width:300px}
+
+  /* pasos y lo que incluye, con más presencia */
+  .paso{padding:28px}
+  .paso .num{font-size:48px}
+  .paso h3{font-size:24px}
+  .caja-a,.caja-b{padding:26px 30px}
+  .caja-a h3,.caja-b h3{font-size:26px}
+  /* lo que incluye, en dos columnas; precios y notas a todo el ancho */
+  .caja-a{display:grid;grid-template-columns:1fr 1fr;column-gap:44px}
+  .caja-a > :not(.item-al){grid-column:1 / -1}
+  .precios-neg{margin:26px 0 18px}
+  .precios-neg .linea{font-size:18px;padding:18px 0}
+}
 </style>
 </head>
 <body>
