@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- Vitrina · Página de venta de Vitrina · negocios de puertas abiertas · actualizada 29/08/2026 · compatible con convertidor v2 -->
+<!-- Vitrina · Página de venta de Vitrina · negocios de puertas abiertas · actualizada 13/12/2026 · compatible con convertidor v2 -->
 <html lang="es-CO">
 <head>
 <meta charset="utf-8">
@@ -140,8 +140,6 @@ h2{font-size:28px;margin-bottom:16px}
   border-radius:2px;background:var(--acento)}
 .abrir{display:inline-block;background:var(--acento);color:var(--carta);text-decoration:none;
   border-radius:12px;padding:12px 22px;font-size:15px;font-weight:600}
-.marbete{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--marcotxt);
-  background:var(--pastel);border-radius:999px;padding:4px 11px;flex:none}
 .pasos{display:grid;gap:12px;grid-template-columns:1fr}
 @media(min-width:720px){.pasos{grid-template-columns:repeat(3,1fr)}}
 .paso{background:var(--carta);border:1px solid var(--marco);border-radius:18px;padding:20px}
@@ -221,33 +219,6 @@ h2{font-size:28px;margin-bottom:16px}
 .post .foto{width:64px;height:64px}
 
 .alcance{display:grid;gap:12px;grid-template-columns:1fr}
-/* Línea de tiempo: avanza sola de izquierda a derecha cuando entra en
-   pantalla y se queda quieta en "Hoy". No se repite en bucle a propósito:
-   volver a empezar en "Antes" borra el argumento. El visitante puede
-   arrastrarla con el dedo en cualquier momento. */
-.tira-vit{overflow-x:auto;scroll-behavior:auto;margin-top:22px;padding-bottom:12px;
-  scrollbar-width:thin;-webkit-overflow-scrolling:touch}
-.tira-vit::-webkit-scrollbar{height:5px}
-.tira-vit::-webkit-scrollbar-thumb{background:var(--marco);border-radius:9px}
-.evolucion{display:flex;gap:14px;width:max-content;padding-right:14px}
-.hito{width:min(74vw,262px);flex:none}
-/* el eje va dentro de la tira, no encima: así cada fecha queda sobre su
-   tarjeta y no se despega cuando el visitante la arrastra */
-.marca{position:relative;padding-bottom:18px;margin-bottom:11px}
-.marca::before{content:"";position:absolute;left:5px;right:-14px;bottom:5px;
-  height:2px;background:var(--marco)}
-.hito:last-child .marca::before{display:none}
-.marca i{position:absolute;left:0;bottom:0;width:11px;height:11px;border-radius:50%;
-  background:var(--marco);box-shadow:0 0 0 3px var(--papel)}
-.hito:last-child .marca i{background:var(--acento)}
-.fecha{display:block;font-size:12px;letter-spacing:.09em;text-transform:uppercase;
-  color:var(--acento);font-weight:600}
-.paso-vit{background:var(--carta);border:1px solid var(--marco);border-radius:14px;
-  overflow:hidden;opacity:.5;transition:opacity .8s ease}
-.paso-vit.viva{opacity:1}
-.paso-vit img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
-.paso-vit p{padding:13px 15px 15px;font-size:15px;line-height:1.5;color:var(--tinta);margin:0}
-@media(prefers-reduced-motion:reduce){.paso-vit{opacity:1;transition:none}}
 @media(min-width:720px){.alcance{grid-template-columns:1fr 1fr}
 /* con una sola caja, ocupa el ancho: la mitad vacía se lee como error */
 .alcance:has(>:only-child){grid-template-columns:1fr}}
@@ -271,14 +242,8 @@ h2{font-size:28px;margin-bottom:16px}
 .no-lista li::before{content:"";position:absolute;left:0;top:.66em;width:15px;height:2px;
   background:var(--acento);opacity:.75}
 
-.cifras{display:grid;gap:12px;grid-template-columns:1fr;margin:4px 0 18px}
-.cifra{background:var(--carta);border:1px solid var(--marco);border-radius:18px;padding:18px 20px}
-.cifra .dato{font-size:40px;line-height:1;color:var(--acento)}
-.cifra p{font-size:15px;color:var(--suave);margin-top:7px}
-.fuente{font-size:12.5px;color:var(--suave);margin-top:14px}
 .continua{background:var(--carta);border:1px solid var(--marco);border-radius:18px;padding:18px 20px;margin-top:12px}
 .continua h3{font-size:19px;margin-bottom:4px}
-@media(min-width:720px){.cifras{grid-template-columns:repeat(3,1fr)}}
 
 /* ─── visor de demos ───────────────────────────────────────────────
    Las demos abren dentro de esta misma página, en una capa con barra
@@ -359,14 +324,11 @@ body.vt-quieto{overflow:hidden}
   /* franjas de lado a lado para separar las secciones */
   body > section.seccion:nth-of-type(2),
   body > section.seccion:nth-of-type(4){background:var(--pastel)}
-  body > section.seccion:nth-of-type(2) .cifra,
-  body > section.seccion:nth-of-type(2) .continua{background:var(--carta)}
-  .cifra .dato{font-size:52px}
 
   /* muestrario en dos columnas */
-  body > section.seccion:nth-of-type(3) > .wrap{display:grid;
+  body > section.seccion:nth-of-type(2) > .wrap{display:grid;
     grid-template-columns:1fr 1fr;column-gap:18px;align-items:start}
-  body > section.seccion:nth-of-type(3) > .wrap > :not(.demo){grid-column:1 / -1}
+  body > section.seccion:nth-of-type(2) > .wrap > :not(.demo){grid-column:1 / -1}
   .demo{margin-bottom:18px}
   .demo .adentro ul{grid-template-columns:1fr}
 
@@ -457,19 +419,6 @@ body.vt-quieto{overflow:hidden}
 </div></section>
 
 <section class="seccion"><div class="wrap">
-  <div class="rotulo">Por qué ahora</div>
-  <h2>Su negocio ya está conectado</h2>
-  <div class="cifras">
-    <div class="cifra"><div class="dato">9 de 10</div><p>de los colombianos que entran a internet lo hacen desde el celular.</p></div>
-    <div class="cifra"><div class="dato">8 de 10</div><p>lo usan principalmente para redes sociales.</p></div>
-    <div class="cifra"><div class="dato">32 % → 57 %</div><p>subió el acceso a internet en el campo en tres años.</p></div>
-  </div>
-  <p class="apoyo">Su cliente ya lo está buscando, desde el celular, en donde pasa el día. Lo que usted publica en redes funciona, pero dura un día y se lo lleva el scroll.</p>
-  <p class="apoyo">Y la línea entre el negocio con puerta y el que vende por WhatsApp se está borrando. El taller abre local. La veterinaria empieza a despachar por encargo. La marca que vendía por Instagram monta punto de venta. El mismo lugar sirve para los dos: se enciende una sección y se apaga otra, sin rehacer nada.</p>
-  <p class="fuente">Fuente: DANE, Encuesta de Calidad de Vida.</p>
-</div></section>
-
-<section class="seccion"><div class="wrap">
   <div class="rotulo">Muestrario</div>
   <h2>Negocios como el suyo</h2>
   <p class="apoyo">Cada uno abre completo y funcionando. Se ven primero en el celular, que es exactamente como los va a ver su cliente.</p>
@@ -479,7 +428,6 @@ body.vt-quieto{overflow:hidden}
       <span class="mini"><img src="icono-patitas-felices.webp" alt="" loading="lazy"
         onerror="this.replaceWith(document.createTextNode('FOTO'))"></span>
       <span><h3>Patitas Felices</h3><span class="giro">Veterinaria y tienda · Perros y gatos</span></span>
-      <span class="marbete">Vienen a mi negocio</span>
     </summary>
     <div class="adentro">
       <p>Tiene local y clientes del barrio. Su problema es quien todavía no lo conoce y busca «veterinaria cerca» en el celular.</p>
@@ -497,7 +445,6 @@ body.vt-quieto{overflow:hidden}
       <span class="mini"><img src="icono-la-alameda.webp" alt="" loading="lazy"
         onerror="this.replaceWith(document.createTextNode('FOTO'))"></span>
       <span><h3>Hotel La Alameda</h3><span class="giro">Alojamiento familiar · Centro del pueblo</span></span>
-      <span class="marbete">Vienen a mi negocio</span>
     </summary>
     <div class="adentro">
       <p>Lo buscan desde otra ciudad, de noche y desde el celular. Tiene que resolver disponibilidad sin que nadie llame.</p>
@@ -515,7 +462,6 @@ body.vt-quieto{overflow:hidden}
       <span class="mini"><img src="icono-el-naranjal.webp" alt="" loading="lazy"
         onerror="this.replaceWith(document.createTextNode('FOTO'))"></span>
       <span><h3>Hacienda El Naranjal</h3><span class="giro">Bodas · Quince años · Eventos de empresa</span></span>
-      <span class="marbete">Vienen a mi negocio</span>
     </summary>
     <div class="adentro">
       <p>Una decisión cara que se toma de a dos y con meses de anticipación. La página tiene que aguantar que la revisen varias veces.</p>
@@ -533,7 +479,6 @@ body.vt-quieto{overflow:hidden}
       <span class="mini"><img src="icono-criadero-el-alto.webp" alt="" loading="lazy"
         onerror="this.replaceWith(document.createTextNode('FOTO'))"></span>
       <span><h3>Criadero El Alto</h3><span class="giro">Paso fino colombiano · Cría, monta y entrenamiento</span></span>
-      <span class="marbete">Vienen a mi negocio</span>
     </summary>
     <div class="adentro">
       <p>El comprador de paso fino juzga la andadura antes que el precio, y eso solo se ve en video. La página reúne los que el criadero ya publicó, en vez de dejarlos perdidos en el scroll.</p>
@@ -551,7 +496,6 @@ body.vt-quieto{overflow:hidden}
       <span class="mini"><img src="icono-ganaderia-la-esperanza.webp" alt="" loading="lazy"
         onerror="this.replaceWith(document.createTextNode('FOTO'))"></span>
       <span><h3>Ganadería La Esperanza</h3><span class="giro">Brahman y Gyr de registro · Reproductores, hembras y genética</span></span>
-      <span class="marbete">Vienen a mi negocio</span>
     </summary>
     <div class="adentro">
       <p>El que compra genética compra papeles y confianza. Registro, sanidad y progenie tienen que estar visibles antes de la primera pregunta, no después.</p>
@@ -569,7 +513,6 @@ body.vt-quieto{overflow:hidden}
       <span class="mini"><img src="icono-inmobiliaria-los-cedros.webp" alt="" loading="lazy"
         onerror="this.replaceWith(document.createTextNode('FOTO'))"></span>
       <span><h3>Inmobiliaria Los Cedros</h3><span class="giro">Arriendos · Ventas · Lotes · Propiedad horizontal</span></span>
-      <span class="marbete">Vienen a mi negocio</span>
     </summary>
     <div class="adentro">
       <p>Dos clientes opuestos entran por la misma puerta: el que busca dónde vivir y el que tiene un inmueble parado. La página los separa desde la primera pantalla.</p>
@@ -588,7 +531,6 @@ body.vt-quieto{overflow:hidden}
       <span class="mini"><img src="icono-optica-claridad.webp" alt="" loading="lazy"
         onerror="this.replaceWith(document.createTextNode('FOTO'))"></span>
       <span><h3>Óptica Claridad</h3><span class="giro">Examen visual, monturas y lentes · Entrega en 48 horas</span></span>
-      <span class="marbete">Vienen a mi negocio</span>
     </summary>
     <div class="adentro">
       <p>El que necesita gafas busca «óptica cerca» y entra a la primera que aparece con precio y horario. Si no aparece, la venta se hizo en la otra cuadra.</p>
@@ -607,7 +549,6 @@ body.vt-quieto{overflow:hidden}
       <span class="mini"><img src="icono-dental-el-roble.webp" alt="" loading="lazy"
         onerror="this.replaceWith(document.createTextNode('FOTO'))"></span>
       <span><h3>Dental El Roble</h3><span class="giro">Odontología general y estética · Urgencias el mismo día</span></span>
-      <span class="marbete">Vienen a mi negocio</span>
     </summary>
     <div class="adentro">
       <p>La urgencia odontológica no espera: el que amanece con dolor abre el mapa y le escribe al primero que le conteste. Esa página tiene que estar lista.</p>
@@ -630,114 +571,9 @@ body.vt-quieto{overflow:hidden}
     <a class="ev" data-ev="ir_cotizador" href="cotizador.html"
       style="display:inline-block;background:var(--acento);color:var(--carta);text-decoration:none;
       border-radius:12px;padding:13px 22px;font-weight:700">Cotizar mi vitrina</a>
-    <p style="color:var(--suave);font-size:14px;margin-top:16px">¿Cada servicio necesita su propia
-      sección? Mire el <a href="sitio-corporativo.html" style="color:var(--acento)">sitio con varias
-      secciones</a>. ¿Hay que cobrar en línea? La <a href="tienda-en-linea.html" style="color:var(--acento)">tienda
-      con pagos</a>.</p>
   </div>
   
 </div></section>
-
-<section class="seccion"><div class="wrap">
-  <div class="rotulo">De dónde viene el nombre</div>
-  <h2>La vitrina siempre existió. Cambió de sitio.</h2>
-  <p class="apoyo">Un negocio siempre ha tenido dónde mostrar lo que vende. Lo que cambia cada tantos años es dónde queda esa vitrina, y quién pasa por el frente. <span class="acota">Fechas aproximadas.</span></p>
-  <div class="tira-vit" id="tira-vit"><div class="evolucion">
-    <div class="hito">
-      <div class="marca"><span class="fecha">Hasta 1950</span><i></i></div>
-      <div class="paso-vit">
-        <img src="vitrina-1-vidrio.webp" alt="Vitrina de vidrio de una tienda de barrio" loading="lazy">
-        <p>Solo existía lo que le quedaba de paso.</p>
-      </div>
-    </div>
-    <div class="hito">
-      <div class="marca"><span class="fecha">1955</span><i></i></div>
-      <div class="paso-vit">
-        <img src="vitrina-radio-tv.webp" alt="Radio de mesa y televisor de tubo sobre un mueble" loading="lazy">
-        <p>Se oía en la radio y se veía en televisión.</p>
-      </div>
-    </div>
-    <div class="hito">
-      <div class="marca"><span class="fecha">1970</span><i></i></div>
-      <div class="paso-vit">
-        <img src="vitrina-prensa.webp" alt="Periódico abierto en la página de clasificados" loading="lazy">
-        <p>Se buscaba en los clasificados del periódico.</p>
-      </div>
-    </div>
-    <div class="hito">
-      <div class="marca"><span class="fecha">1990</span><i></i></div>
-      <div class="paso-vit">
-        <img src="vitrina-2-aviso.webp" alt="Aviso de fachada y directorio telefónico" loading="lazy">
-        <p>Se buscaba por el nombre en el directorio.</p>
-      </div>
-    </div>
-    <div class="hito">
-      <div class="marca"><span class="fecha">2005</span><i></i></div>
-      <div class="paso-vit">
-        <img src="vitrina-3-web.webp" alt="Página web en un computador de escritorio" loading="lazy">
-        <p>Se buscaba desde la casa, en un computador.</p>
-      </div>
-    </div>
-    <div class="hito">
-      <div class="marca"><span class="fecha">2015</span><i></i></div>
-      <div class="paso-vit">
-        <img src="vitrina-4-celular.webp" alt="Cuadrícula de productos en un celular" loading="lazy">
-        <p>Se busca en el celular, y aparece o no aparece.</p>
-      </div>
-    </div>
-  </div></div>
-</div></section>
-
-<script>
-(function(){
-  var riel = document.getElementById('tira-vit');
-  if(!riel) return;
-  var fichas = riel.querySelectorAll('.paso-vit');
-  var quieto = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion:reduce)').matches);
-  var tocado = false, andando = false;
-
-  ['pointerdown','wheel','touchstart','keydown'].forEach(function(e){
-    riel.addEventListener(e, function(){ tocado = true; }, {passive:true});
-  });
-
-  function encender(){                       // las fichas se aclaran al pasar
-    var b = riel.getBoundingClientRect();
-    fichas.forEach(function(f){
-      var c = f.getBoundingClientRect();
-      f.classList.toggle('viva', c.left < b.right - 40 && c.right > b.left + 40);
-    });
-  }
-  riel.addEventListener('scroll', encender, {passive:true});
-
-  function recorrer(){
-    if(andando) return;
-    andando = true;
-    var meta = riel.scrollWidth - riel.clientWidth;
-    if(meta < 10 || quieto){ fichas.forEach(function(f){ f.classList.add('viva'); }); return; }
-    var t0 = null, dur = 13500, espera = 1300;
-    function paso(t){
-      if(t0 === null) t0 = t;
-      var p = (t - t0 - espera) / dur;
-      if(tocado) { encender(); return; }       // si el visitante la agarra, se suelta
-      if(p > 0){
-        // 70% parejo y 30% suavizado: entra y sale con calma sin frenar en seco
-        var s = p * p * (3 - 2 * p);
-        riel.scrollLeft = meta * Math.min(1, 0.7 * p + 0.3 * s);
-      }
-      encender();
-      if(p < 1) requestAnimationFrame(paso);
-    }
-    requestAnimationFrame(paso);
-  }
-
-  if('IntersectionObserver' in window){
-    new IntersectionObserver(function(e){
-      if(e[0].isIntersecting) recorrer();
-    }, {threshold:.35}).observe(riel);
-  } else { recorrer(); }
-  encender();
-})();
-</script>
 
 <section class="seccion"><div class="wrap">
   <div class="rotulo">Cómo funciona</div>
@@ -745,7 +581,7 @@ body.vt-quieto{overflow:hidden}
   <div class="pasos">
     <div class="paso"><div class="num">1</div><h3>Armamos el contenido</h3><p>Fotos, textos, servicios y lo que ya publica en redes, ordenado en secciones que su cliente entiende de una.</p></div>
     <div class="paso"><div class="num">2</div><h3>Construimos y publicamos</h3><p>Página completa, código QR propio y WhatsApp con un mensaje distinto por producto. Queda andando y queda suya.</p></div>
-    <div class="paso"><div class="num">3</div><h3>Conectamos el circuito</h3><p>Ficha de Google, Instagram y TikTok apuntando a la página, y la página apuntando a su WhatsApp. Lo que publica deja de perderse.</p></div>
+    <div class="paso"><div class="num">3</div><h3>Conectamos el circuito</h3><p>Ficha de Google, Instagram y TikTok apuntando a la página, y la página apuntando a su WhatsApp.</p></div>
   </div>
 </div></section>
 
@@ -766,7 +602,7 @@ body.vt-quieto{overflow:hidden}
       <div class="item-al"><div class="fila-i"><span><b>Página completa con catálogo de hasta 19 productos</b><small>Secciones según su tipo de negocio, contenido, fotos optimizadas y enlaces</small></span><button class="porque" type="button" aria-expanded="false">¿Para qué sirve?</button></div>
         <div class="leyenda" role="note">Sus productos o servicios, sus fotos, su horario, su dirección y sus medios de pago, ordenados para que el cliente <b>entienda en segundos qué vende y cómo comprarle</b>. Las fotos se optimizan para que la página abra rápido aun con datos del celular.</div></div>
       <div class="item-al"><div class="fila-i"><span><b>Sus redes en la página</b><small>TikTok, Instagram, Facebook, YouTube y Google, enlazados a sus perfiles</small></span><button class="porque" type="button" aria-expanded="false">¿Para qué sirve?</button></div>
-        <div class="leyenda" role="note">Lo que publica en redes se pierde en el scroll en pocos días. La página <b>reúne todas sus redes en un solo enlace</b>, el que pone en la biografía de Instagram o TikTok, y le da un lugar fijo a lo que publica.</div></div>
+        <div class="leyenda" role="note">La página <b>reúne todas sus redes en un solo enlace</b>, el que pone en la biografía de Instagram o TikTok, y le da un lugar fijo a lo que publica.</div></div>
       <div class="item-al"><div class="fila-i"><span><b>WhatsApp desde cada producto</b><small>Cada uno abre el chat con un mensaje distinto, ya escrito</small></span><button class="porque" type="button" aria-expanded="false">¿Para qué sirve?</button></div>
         <div class="leyenda" role="note">El cliente toca un producto y a usted le llega, por ejemplo: <b>«Hola, me interesa la habitación doble. ¿Me da más información?»</b>. Desde el primer mensaje sabe qué quiere la persona, y ella no tiene que pensar cómo empezar la conversación.</div></div>
       <div class="item-al"><div class="fila-i"><span><b>Código QR</b><small>Su página en la cámara del celular</small></span><button class="porque" type="button" aria-expanded="false">¿Para qué sirve?</button></div>
@@ -776,14 +612,14 @@ body.vt-quieto{overflow:hidden}
       <div class="item-al"><div class="fila-i"><span><b>Correo corporativo, adicional</b><small>nombre@sunegocio.com.co por $80.000</small></span><button class="porque" type="button" aria-expanded="false">¿Para qué sirve?</button></div>
         <div class="leyenda" role="note">Un correo como <b>reservas@hotelelroble.com.co</b> en vez de un Gmail. Cuando envía una cotización, una confirmación o una factura, el cliente ve el nombre de su negocio, no una cuenta gratuita.</div></div>
       <div class="item-al"><div class="fila-i"><span><b>Guía de uso de las redes</b><small>Por escrito: qué publicar, cada cuánto y cómo enlazarlo a la página. No se cobra aparte</small></span><button class="porque" type="button" aria-expanded="false">¿Para qué sirve?</button></div>
-        <div class="leyenda" role="note">Una guía corta con <b>qué publicar, cada cuánto y cómo llevar a la gente de las redes a su página</b> y de ahí a su WhatsApp. Así lo que publica deja de perderse.</div></div>
+        <div class="leyenda" role="note">Una guía corta con <b>qué publicar, cada cuánto y cómo llevar a la gente de las redes a su página</b> y de ahí a su WhatsApp.</div></div>
       <div class="tabla precios-neg">
         <div class="linea"><span>Página para negocio<small>Catálogo de hasta 19 productos · dominio propio incluido el primer año</small></span><span>$590.000</span></div>
         <div class="linea"><span>Renovación anual<small>Dominio, página en línea y autogestionador un año más</small></span><span>$150.000</span></div>
         <div class="linea"><span>Correo corporativo, adicional<small>nombre@sunegocio.com.co</small></span><span>$80.000</span></div>
       </div>
       <p class="aporte">Usted nos suministra el material gráfico. Si tiene guion, videos u observaciones puntuales, el resultado sale más profesional.</p>
-      <p class="aporte"><b>Esto es la base, y se arma sobre su negocio. Si de acuerdo con su necesidad requiere el desarrollo de secciones nuevas —un catálogo, un calendario, una tienda en línea con pagos, un software a la medida de su operación u otro desarrollo que su negocio requiera— se desarrolla con un valor a convenir que se acuerda antes de empezar.</b></p>
+      <p class="aporte">Secciones nuevas o desarrollos a la medida se cotizan aparte, antes de empezar.</p>
       <p class="puntual">¿Tiene una necesidad puntual? <a class="wa-ev" data-ev="necesidad_puntual" href="https://wa.me/573192493401?text=Buenas%2C%20tengo%20una%20necesidad%20puntual%20para%20mi%20p%C3%A1gina" target="_blank" rel="noopener">Consúltenos</a>.</p>
     </div>
   </div>
