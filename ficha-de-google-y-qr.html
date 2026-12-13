@@ -369,9 +369,13 @@ body.vt-quieto{overflow:hidden}
 .condiciones p{font-size:15px;color:var(--suave);padding-left:18px;position:relative}
 .condiciones p::before{content:"";position:absolute;left:0;top:.7em;width:9px;height:2px;background:var(--acento)}
 .condiciones b{color:var(--tinta)}
+.volver{position:fixed;top:12px;left:12px;z-index:50;background:var(--carta);color:var(--tinta);text-decoration:none;
+  border:1px solid var(--marco);border-radius:999px;padding:8px 15px;font-size:14px;font-weight:600;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.top{padding-top:62px}
 </style>
 </head>
 <body>
+<a class="volver" href="./" aria-label="Volver a Vitrina">&lsaquo; Volver</a>
 <header class="top"><div class="wrap">
   <nav class="pestanas" aria-label="Qué busca">
     <a href="./">Para su negocio</a>
