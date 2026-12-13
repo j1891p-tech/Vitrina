@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- Vitrina · Veterinaria y tienda de mascotas · con local · actualizada 27/08/2026 · compatible con convertidor v2 -->
+<!-- Vitrina · Veterinaria y tienda de mascotas · con local · actualizada 13/12/2026 · compatible con convertidor v2 -->
 <html lang="es-CO">
 <head>
 <meta charset="utf-8">
@@ -102,6 +102,19 @@ h2{font-size:28px;margin-bottom:16px}
 .serv p{font-size:14.5px;color:var(--suave)}
 .serv .val{font-size:17px;color:var(--acento);white-space:nowrap;font-weight:600}
 .mini{display:inline-block;margin-top:11px;background:var(--acento);color:var(--carta);text-decoration:none;border-radius:11px;padding:10px 16px;font-size:14px;font-weight:600}
+/* pago con Bre-B */
+.breb{background:var(--carta);border-radius:var(--r);padding:20px;display:grid;gap:18px;grid-template-columns:1fr}
+@media(min-width:620px){.breb{grid-template-columns:200px 1fr;align-items:center}}
+.breb .qr{background:#fff;border:1px solid var(--marco);border-radius:16px;padding:12px;max-width:200px;margin:0 auto;width:100%;height:auto;flex:initial}
+.breb .qr svg{display:block;width:100%;height:auto;shape-rendering:crispEdges}
+.breb .qr small{display:block;text-align:center;font-size:11.5px;color:var(--suave);margin-top:6px}
+.llave{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--pastel);border-radius:12px;padding:10px 10px 10px 14px;margin:4px 0 14px}
+.llave b{font-size:18px;letter-spacing:.01em;color:var(--tinta);word-break:break-all}
+.llave span{display:block;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--marcotxt)}
+.llave button{border:0;background:var(--acento);color:var(--carta);border-radius:10px;padding:10px 14px;font:inherit;font-size:14px;font-weight:600;cursor:pointer;white-space:nowrap}
+.pasos-pago{list-style:none;counter-reset:p;display:grid;gap:8px;margin:0 0 4px;padding:0}
+.pasos-pago li{counter-increment:p;font-size:14.5px;color:var(--suave);padding-left:30px;position:relative}
+.pasos-pago li::before{content:counter(p);position:absolute;left:0;top:0;width:21px;height:21px;border-radius:50%;background:var(--acento);color:var(--carta);font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center}
 
 /* quién atiende */
 .equipo{background:var(--carta);border-radius:var(--r);padding:18px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
@@ -250,11 +263,28 @@ h2{font-size:28px;margin-bottom:16px}
     <div class="dato"><span>Domingos</span><span>9:00 a.m. – 1:00 p.m.</span></div>
     <div class="dato"><span>Urgencias</span><span>Sin cita, en horario de atención</span></div>
     <div class="dato"><span>Dirección</span><span>Calle 00 # 00 – 00</span></div>
-    <div class="dato"><span>Pagos</span><span>Efectivo, tarjeta, Nequi</span></div>
+    <div class="dato"><span>Pagos</span><span>Efectivo, tarjeta, Nequi, Bre-B</span></div>
   </div>
   <div class="mapas">
     <a class="vinculo ev demo" data-ev="maps" href="#" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" d="M19.527 4.799c1.212 2.608.937 5.678-.405 8.173-1.101 2.047-2.744 3.74-4.098 5.614-.619.858-1.244 1.75-1.669 2.727-.141.325-.263.658-.383.992-.121.333-.224.673-.34 1.008-.109.314-.236.684-.627.687h-.007c-.466-.001-.579-.53-.695-.887-.284-.874-.581-1.713-1.019-2.525-.51-.944-1.145-1.817-1.79-2.671L19.527 4.799zM8.545 7.705l-3.959 4.707c.724 1.54 1.821 2.863 2.871 4.18.247.31.494.622.737.936l4.984-5.925-.029.01c-1.741.601-3.691-.291-4.392-1.987a3.377 3.377 0 0 1-.209-.716c-.063-.437-.077-.761-.004-1.198l.001-.007zM5.492 3.149l-.003.004c-1.947 2.466-2.281 5.88-1.117 8.77l4.785-5.689-.058-.05-3.607-3.035zM14.661.436l-3.838 4.563a.295.295 0 0 1 .027-.01c1.6-.551 3.403.15 4.22 1.626.176.319.323.683.377 1.045.068.446.085.773.012 1.22l-.003.016 3.836-4.561A8.382 8.382 0 0 0 14.67.439l-.009-.003zM9.466 5.868L14.162.285l-.047-.012A8.31 8.31 0 0 0 11.986 0a8.439 8.439 0 0 0-6.169 2.766l-.016.018 3.665 3.084z"/></svg> Google Maps</a>
     <a class="vinculo ev demo" data-ev="waze" href="#" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" d="M13.218 0C9.915 0 6.835 1.49 4.723 4.148c-1.515 1.913-2.31 4.272-2.31 6.706v1.739c0 .894-.62 1.738-1.862 1.813-.298.025-.547.224-.547.522-.05.82.82 2.31 2.012 3.502.82.844 1.788 1.515 2.832 2.036a3 3 0 0 0 2.955 3.528 2.966 2.966 0 0 0 2.931-2.385h2.509c.323 1.689 2.086 2.856 3.974 2.21 1.64-.546 2.36-2.409 1.763-3.924a12.84 12.84 0 0 0 1.838-1.465 10.73 10.73 0 0 0 3.18-7.65c0-2.882-1.118-5.589-3.155-7.625A10.899 10.899 0 0 0 13.218 0zm0 1.217c2.558 0 4.967.994 6.78 2.807a9.525 9.525 0 0 1 2.807 6.78A9.526 9.526 0 0 1 20 17.585a9.647 9.647 0 0 1-6.78 2.807h-2.46a3.008 3.008 0 0 0-2.93-2.41 3.03 3.03 0 0 0-2.534 1.367v.024a8.945 8.945 0 0 1-2.41-1.788c-.844-.844-1.316-1.614-1.515-2.11a2.858 2.858 0 0 0 1.441-.846 2.959 2.959 0 0 0 .795-2.036v-1.789c0-2.11.696-4.197 2.012-5.861 1.863-2.385 4.62-3.726 7.6-3.726zm-2.41 5.986a1.192 1.192 0 0 0-1.191 1.192 1.192 1.192 0 0 0 1.192 1.193A1.192 1.192 0 0 0 12 8.395a1.192 1.192 0 0 0-1.192-1.192zm7.204 0a1.192 1.192 0 0 0-1.192 1.192 1.192 1.192 0 0 0 1.192 1.193 1.192 1.192 0 0 0 1.192-1.193 1.192 1.192 0 0 0-1.192-1.192zm-7.377 4.769a.596.596 0 0 0-.546.845 4.813 4.813 0 0 0 4.346 2.757 4.77 4.77 0 0 0 4.347-2.757.596.596 0 0 0-.547-.845h-.025a.561.561 0 0 0-.521.348 3.59 3.59 0 0 1-3.254 2.061 3.591 3.591 0 0 1-3.254-2.061.64.64 0 0 0-.546-.348z"/></svg> Waze</a>
+  </div>
+</div></section>
+
+<section class="seccion"><div class="wrap">
+  <div class="rotulo">Pagar</div>
+  <h2>Pague con Bre-B, desde cualquier banco</h2>
+  <div class="breb">
+    <div class="qr pago-qr"><svg viewBox="-2 -2 29 29" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="-2" y="-2" width="29" height="29" fill="#fff"/><path fill="#2C2840" d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM8 0h1v1h-1zM9 0h1v1h-1zM11 0h1v1h-1zM13 0h1v1h-1zM14 0h1v1h-1zM16 0h1v1h-1zM18 0h1v1h-1zM19 0h1v1h-1zM20 0h1v1h-1zM21 0h1v1h-1zM22 0h1v1h-1zM23 0h1v1h-1zM24 0h1v1h-1zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h1v1h-1zM9 1h1v1h-1zM10 1h1v1h-1zM11 1h1v1h-1zM13 1h1v1h-1zM14 1h1v1h-1zM18 1h1v1h-1zM24 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM6 2h1v1h-1zM9 2h1v1h-1zM11 2h1v1h-1zM13 2h1v1h-1zM14 2h1v1h-1zM15 2h1v1h-1zM16 2h1v1h-1zM18 2h1v1h-1zM20 2h1v1h-1zM21 2h1v1h-1zM22 2h1v1h-1zM24 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM6 3h1v1h-1zM9 3h1v1h-1zM12 3h1v1h-1zM14 3h1v1h-1zM15 3h1v1h-1zM16 3h1v1h-1zM18 3h1v1h-1zM20 3h1v1h-1zM21 3h1v1h-1zM22 3h1v1h-1zM24 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM6 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM12 4h1v1h-1zM13 4h1v1h-1zM16 4h1v1h-1zM18 4h1v1h-1zM20 4h1v1h-1zM21 4h1v1h-1zM22 4h1v1h-1zM24 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM12 5h1v1h-1zM14 5h1v1h-1zM15 5h1v1h-1zM18 5h1v1h-1zM24 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM15 6h1v1h-1zM18 6h1v1h-1zM19 6h1v1h-1zM20 6h1v1h-1zM21 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM24 6h1v1h-1zM10 7h1v1h-1zM13 7h1v1h-1zM15 7h1v1h-1zM3 8h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM9 8h1v1h-1zM10 8h1v1h-1zM12 8h1v1h-1zM13 8h1v1h-1zM14 8h1v1h-1zM16 8h1v1h-1zM17 8h1v1h-1zM22 8h1v1h-1zM23 8h1v1h-1zM24 8h1v1h-1zM2 9h1v1h-1zM3 9h1v1h-1zM4 9h1v1h-1zM5 9h1v1h-1zM17 9h1v1h-1zM18 9h1v1h-1zM19 9h1v1h-1zM20 9h1v1h-1zM2 10h1v1h-1zM7 10h1v1h-1zM17 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM21 10h1v1h-1zM22 10h1v1h-1zM23 10h1v1h-1zM24 10h1v1h-1zM0 11h1v1h-1zM1 11h1v1h-1zM2 11h1v1h-1zM3 11h1v1h-1zM4 11h1v1h-1zM5 11h1v1h-1zM17 11h1v1h-1zM18 11h1v1h-1zM19 11h1v1h-1zM20 11h1v1h-1zM21 11h1v1h-1zM24 11h1v1h-1zM1 12h1v1h-1zM2 12h1v1h-1zM3 12h1v1h-1zM4 12h1v1h-1zM6 12h1v1h-1zM7 12h1v1h-1zM19 12h1v1h-1zM21 12h1v1h-1zM1 13h1v1h-1zM2 13h1v1h-1zM3 13h1v1h-1zM7 13h1v1h-1zM17 13h1v1h-1zM24 13h1v1h-1zM1 14h1v1h-1zM2 14h1v1h-1zM3 14h1v1h-1zM4 14h1v1h-1zM5 14h1v1h-1zM17 14h1v1h-1zM21 14h1v1h-1zM22 14h1v1h-1zM23 14h1v1h-1zM24 14h1v1h-1zM0 15h1v1h-1zM4 15h1v1h-1zM7 15h1v1h-1zM21 15h1v1h-1zM22 15h1v1h-1zM24 15h1v1h-1zM2 16h1v1h-1zM3 16h1v1h-1zM6 16h1v1h-1zM7 16h1v1h-1zM8 16h1v1h-1zM11 16h1v1h-1zM15 16h1v1h-1zM17 16h1v1h-1zM18 16h1v1h-1zM23 16h1v1h-1zM9 17h1v1h-1zM10 17h1v1h-1zM11 17h1v1h-1zM12 17h1v1h-1zM14 17h1v1h-1zM15 17h1v1h-1zM16 17h1v1h-1zM18 17h1v1h-1zM19 17h1v1h-1zM22 17h1v1h-1zM0 18h1v1h-1zM1 18h1v1h-1zM2 18h1v1h-1zM3 18h1v1h-1zM4 18h1v1h-1zM5 18h1v1h-1zM6 18h1v1h-1zM10 18h1v1h-1zM11 18h1v1h-1zM12 18h1v1h-1zM13 18h1v1h-1zM15 18h1v1h-1zM16 18h1v1h-1zM19 18h1v1h-1zM23 18h1v1h-1zM0 19h1v1h-1zM6 19h1v1h-1zM8 19h1v1h-1zM9 19h1v1h-1zM15 19h1v1h-1zM20 19h1v1h-1zM22 19h1v1h-1zM0 20h1v1h-1zM2 20h1v1h-1zM3 20h1v1h-1zM4 20h1v1h-1zM6 20h1v1h-1zM10 20h1v1h-1zM14 20h1v1h-1zM15 20h1v1h-1zM16 20h1v1h-1zM17 20h1v1h-1zM18 20h1v1h-1zM19 20h1v1h-1zM23 20h1v1h-1zM0 21h1v1h-1zM2 21h1v1h-1zM3 21h1v1h-1zM4 21h1v1h-1zM6 21h1v1h-1zM9 21h1v1h-1zM12 21h1v1h-1zM14 21h1v1h-1zM18 21h1v1h-1zM19 21h1v1h-1zM21 21h1v1h-1zM22 21h1v1h-1zM23 21h1v1h-1zM0 22h1v1h-1zM2 22h1v1h-1zM3 22h1v1h-1zM4 22h1v1h-1zM6 22h1v1h-1zM8 22h1v1h-1zM10 22h1v1h-1zM11 22h1v1h-1zM12 22h1v1h-1zM15 22h1v1h-1zM19 22h1v1h-1zM20 22h1v1h-1zM21 22h1v1h-1zM23 22h1v1h-1zM24 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM8 23h1v1h-1zM11 23h1v1h-1zM12 23h1v1h-1zM16 23h1v1h-1zM17 23h1v1h-1zM19 23h1v1h-1zM20 23h1v1h-1zM24 23h1v1h-1zM0 24h1v1h-1zM1 24h1v1h-1zM2 24h1v1h-1zM3 24h1v1h-1zM4 24h1v1h-1zM5 24h1v1h-1zM6 24h1v1h-1zM9 24h1v1h-1zM11 24h1v1h-1zM12 24h1v1h-1zM15 24h1v1h-1zM16 24h1v1h-1zM18 24h1v1h-1zM19 24h1v1h-1zM20 24h1v1h-1zM21 24h1v1h-1zM22 24h1v1h-1zM23 24h1v1h-1zM24 24h1v1h-1z"/><rect x="8.2" y="9.6" width="8.6" height="5.8" rx="1.2" fill="#fff"/><text x="12.5" y="13.4" text-anchor="middle" font-size="2.6" font-weight="700" fill="#463F6B" font-family="sans-serif">Bre-B</text></svg><small>QR de ejemplo</small></div>
+    <div>
+      <div class="llave"><div><span>Llave Bre-B</span><b id="llave-txt">@patitasfelices</b></div><button type="button" id="copiar-llave">Copiar</button></div>
+      <ol class="pasos-pago">
+        <li>Abra la app de su banco o billetera y entre a la zona Bre-B.</li>
+        <li>Escanee el QR o pegue la llave. La plata llega al instante.</li>
+        <li>Mándenos el comprobante y le confirmamos.</li>
+      </ol>
+      <a class="mini wa-ev" data-ev="pago_breb" href="https://wa.me/573001234567?text=Buenas%2C%20ya%20pagu%C3%A9%20con%20Bre-B.%20Les%20env%C3%ADo%20el%20comprobante" target="_blank" rel="noopener">Enviar comprobante por WhatsApp</a>
+    </div>
   </div>
 </div></section>
 
@@ -363,6 +393,21 @@ var MEDICION_GA = "";     // ej: "G-XXXXXXX"
       reloj = setTimeout(function(){aviso.classList.remove('ver')}, 2600);
     });
   });
+  /* copiar la llave Bre-B */
+  var copiar = document.getElementById('copiar-llave');
+  if(copiar){
+    copiar.addEventListener('click', function(){
+      var t = document.getElementById('llave-txt').textContent;
+      var listo = function(){
+        aviso.textContent = 'Llave copiada. Péguela en la zona Bre-B de su banco.';
+        aviso.classList.add('ver'); clearTimeout(reloj);
+        reloj = setTimeout(function(){aviso.classList.remove('ver')}, 2600);
+      };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(t).then(listo, listo);
+      } else { listo(); }
+    });
+  }
 
   /* un evento por cada clic que vale plata */
   document.querySelectorAll('a.ev, a.wa-ev').forEach(function(a){
