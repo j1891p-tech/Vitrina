@@ -40,13 +40,15 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
+.nd{display:block;font-weight:700}
 :root{--papel:#F5EFE9;--tinta:#3A3038;--suave:#6E6068;--acento:#8C5A66;--pastel:#EADEE1;
 --marco:#D9C7CB;--marcotxt:#6B4C54;--carta:#FCF8F5;--max:820px;--r:18px}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--papel);color:var(--tinta);font-family:'Jost',system-ui,sans-serif;
 font-size:16.5px;line-height:1.65;-webkit-font-smoothing:antialiased;padding-bottom:80px}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
-h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:1.15}
+h1,h2,h3,
+.nd{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:1.15}
 a{color:inherit} img{max-width:100%;display:block}
 .seccion{padding:34px 0}
 .rotulo{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--acento);margin-bottom:8px}
@@ -69,7 +71,8 @@ padding:8px 22px;flex-wrap:wrap;text-align:center}
 .top{padding-top:0}
 .tarjeta-ident{background:var(--carta);border:1px solid var(--marco);border-radius:22px;
 padding:26px 24px;position:relative;text-align:center}
-.top h1{font-size:clamp(34px,8vw,52px)}
+.top h1,
+.top .nd{font-size:clamp(34px,8vw,52px)}
 .top .sub{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--acento);margin-top:10px}
 .top .frase{margin:16px auto 0;max-width:48ch;color:var(--suave)}
 .sellos{display:flex;flex-wrap:wrap;gap:7px;margin-top:18px;justify-content:center}
@@ -185,12 +188,15 @@ background:var(--tinta);color:var(--carta);font-size:13.5px;padding:11px 18px;bo
 max-width:min(92vw,420px);text-align:center;opacity:0;pointer-events:none;
 transition:opacity .2s ease,transform .2s ease;z-index:30}
 .aviso.ver{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* SEO: el H1 dice qué se vende; el nombre del negocio de muestra queda como .nd */
+.h1-venta{display:inline;font:inherit;font-weight:700;margin:0;padding:0;letter-spacing:inherit;text-transform:none;color:inherit;line-height:inherit;background:none}
 </style>
 </head>
 <body>
 
 <div class="cinta"><div class="wrap">
-  <span><b>Página modelo para fincas y salones de eventos.</b> Se personaliza según su lugar.</span>
+  <span><h1 class="h1-venta">Página web para finca de eventos y bodas (ejemplo).</h1> Se personaliza según su lugar.</span>
   <a href="#suya">Vea cómo quedaría la suya →</a>
 </div></div>
 
@@ -198,12 +204,12 @@ transition:opacity .2s ease,transform .2s ease;z-index:30}
 
 <header class="top"><div class="wrap">
   <div class="tarjeta-ident">
-    <h1>Hacienda El Naranjal</h1>
+    <div class="nd">Hacienda El Naranjal</div>
     <div class="sub">Bodas · Quince años · Eventos de empresa</div>
     <p class="frase">Casona con jardín, capilla y salón cubierto para 250 personas.
     Un solo evento por día, para que la finca sea suya de principio a fin.</p>
     <div class="sellos">
-      <span class="sello oro">★ 4,9 en Google · 74 reseñas</span>
+      <span class="sello oro">★ 4,9 en Google · 74 reseñas (ejemplo)</span>
       <span class="sello">Recibiendo eventos desde 2009</span>
       <span class="sello">Un solo evento por día</span>
     </div>
@@ -371,7 +377,7 @@ transition:opacity .2s ease,transform .2s ease;z-index:30}
 
 <section class="seccion"><div class="wrap">
   <div class="rotulo">Lo que dicen</div>
-  <h2>Reseñas en Google</h2>
+  <h2>Reseñas en Google (de ejemplo)</h2>
   <div class="resena"><div class="est">★★★★★</div>
     <p>Nos casamos en marzo y todo salió como lo habíamos hablado. La coordinación del día estuvo encima de cada detalle y nosotros solo tuvimos que disfrutar.</p>
     <b>Camila y Esteban · hace 4 meses</b></div>

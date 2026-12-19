@@ -39,13 +39,15 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
+.nd{display:block;font-weight:700}
 :root{--papel:#EFF1F3;--tinta:#23292F;--suave:#5C6771;--acento:#3F5C73;
 --pastel:#DCE3E9;--marco:#C3CDD6;--marcotxt:#3B5062;--carta:#FBFCFD;--max:860px;--r:14px}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--papel);color:var(--tinta);font-family:'Source Sans 3',system-ui,sans-serif;font-size:16.5px;
 line-height:1.6;-webkit-font-smoothing:antialiased;padding-bottom:80px}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
-h1,h2,h3{font-family:'Archivo',system-ui,sans-serif;font-weight:600;line-height:1.18}
+h1,h2,h3,
+.nd{font-family:'Archivo',system-ui,sans-serif;font-weight:600;line-height:1.18}
 a{color:inherit} img{max-width:100%;display:block}
 .seccion{padding:32px 0}
 .rotulo{font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--acento);margin-bottom:7px}
@@ -65,7 +67,8 @@ font-size:10.5px;text-align:center;padding:8px;overflow:hidden;line-height:1.35}
 .top{background:var(--pastel);padding:26px 0 24px;border-radius:0 0 22px 22px}
 .ident{display:flex;gap:15px;align-items:center;flex-wrap:wrap}
 .logo{width:62px;height:62px;border-radius:12px;flex:none}
-.top h1{font-size:clamp(27px,6.4vw,38px)}
+.top h1,
+.top .nd{font-size:clamp(27px,6.4vw,38px)}
 .top .sub{font-size:13.5px;color:var(--suave);margin-top:3px}
 .sellos{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
 .sello{background:var(--carta);border-radius:999px;padding:5px 13px;font-size:12.5px;color:var(--marcotxt)}
@@ -223,19 +226,22 @@ width:24px;height:24px;border-radius:50%;background:var(--acento);color:var(--ca
 display:grid;place-items:center;font-size:13px;font-weight:600}
 .paso h3{font-size:17px;margin-bottom:3px}
 .paso p{font-size:14.5px;color:var(--suave)}
+
+/* SEO: el H1 dice qué se vende; el nombre del negocio de muestra queda como .nd */
+.h1-venta{display:inline;font:inherit;font-weight:700;margin:0;padding:0;letter-spacing:inherit;text-transform:none;color:inherit;line-height:inherit;background:none}
 </style>
 </head>
 <body>
 
 <div class="cinta"><div class="wrap">
-  <span><b>Página modelo para inmobiliarias.</b> Se personaliza según su portafolio.</span>
+  <span><h1 class="h1-venta">Página web para inmobiliaria (ejemplo).</h1> Se personaliza según su portafolio.</span>
   <a href="#suya">Vea cómo quedaría la suya →</a>
 </div></div>
 
 <header class="top"><div class="wrap">
   <div class="ident">
     <div class="logo marco">LOGO</div>
-    <div><h1>Inmobiliaria Los Cedros</h1>
+    <div><div class="nd">Inmobiliaria Los Cedros</div>
       <div class="sub">Arriendos · Ventas · Lotes · Administración de propiedad horizontal</div></div>
   </div>
   <div class="sellos">
@@ -476,7 +482,7 @@ display:grid;place-items:center;font-size:13px;font-weight:600}
 
 <section class="seccion"><div class="wrap">
   <div class="rotulo">Lo que dicen</div>
-  <h2>Reseñas en Google</h2>
+  <h2>Reseñas en Google (de ejemplo)</h2>
   <div class="resena"><div class="est">★★★★★</div><p>Tengo dos apartamentos con ellos desde hace cuatro años. La consignación llega el mismo día todos los meses y cuando ha habido problemas me han avisado de una.</p><b>Gloria E. · hace 2 meses</b></div>
   <div class="resena"><div class="est">★★★★★</div><p>Arrendé con codeudor y el estudio salió en dos días. Me explicaron todo antes de firmar y el inventario quedó con fotos.</p><b>Sebastián A. · hace 3 semanas</b></div>
   <div class="resena"><div class="est">★★★★★</div><p>Administran nuestro conjunto de 48 apartamentos. La rendición de cuentas llega ordenada y la asamblea del año pasado salió sin líos.</p><b>Consejo de administración · hace 5 meses</b></div>

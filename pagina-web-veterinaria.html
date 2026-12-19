@@ -40,11 +40,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
+.nd{display:block;font-weight:700}
 :root{--papel:#F0ECF6;--tinta:#2C2840;--suave:#635F7C;--acento:#463F6B;--pastel:#DFD8EE;--marco:#D5CFE4;--marcotxt:#4A4370;--carta:#FBF9FD;--max:840px;--r:18px}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--papel);color:var(--tinta);font-family:'Nunito Sans',system-ui,sans-serif;font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased;padding-bottom:78px}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
-h1,h2,h3{font-family:'Baloo 2',system-ui,sans-serif;font-weight:700;line-height:1.2}
+h1,h2,h3,
+.nd{font-family:'Baloo 2',system-ui,sans-serif;font-weight:700;line-height:1.2}
 a{color:inherit}
 img{max-width:100%;display:block}
 .seccion{padding:32px 0}
@@ -69,7 +71,8 @@ h2{font-size:28px;margin-bottom:16px}
 .top{background:var(--pastel);padding:26px 0 24px;border-radius:0 0 24px 24px}
 .ident{display:flex;gap:14px;align-items:center}
 .logo{width:56px;height:56px;border-radius:14px;flex:none}
-.top h1{font-size:28px}
+.top h1,
+.top .nd{font-size:28px}
 .top .sub{font-size:14px;color:var(--suave)}
 
 /* banda de urgencias */
@@ -171,22 +174,25 @@ h2{font-size:28px;margin-bottom:16px}
 .ico{width:1.15em;height:1.15em;vertical-align:-.18em;fill:currentColor;flex:none}
 .aviso{position:fixed;left:50%;bottom:86px;transform:translateX(-50%) translateY(8px);background:var(--tinta);color:var(--carta);font-size:13.5px;padding:11px 18px;border-radius:12px;max-width:min(92vw,420px);text-align:center;opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease;z-index:30}
 .aviso.ver{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* SEO: el H1 dice qué se vende; el nombre del negocio de muestra queda como .nd */
+.h1-venta{display:inline;font:inherit;font-weight:700;margin:0;padding:0;letter-spacing:inherit;text-transform:none;color:inherit;line-height:inherit;background:none}
 </style>
 </head>
 <body>
 
 <div class="cinta"><div class="wrap">
-  <span><b>Página modelo para veterinarias.</b> Se personaliza según su negocio.</span>
+  <span><h1 class="h1-venta">Página web para veterinaria (ejemplo).</h1> Se personaliza según su negocio.</span>
   <a href="#suya">Vea cómo quedaría la suya →</a>
 </div></div>
 
 <header class="top"><div class="wrap">
   <div class="ident">
     <div class="logo marco">LOGO</div>
-    <div><h1>Patitas Felices</h1><div class="sub">Veterinaria y tienda · Perros y gatos</div></div>
+    <div><div class="nd">Patitas Felices</div><div class="sub">Veterinaria y tienda · Perros y gatos</div></div>
   </div>
   <div class="sellos">
-    <span class="sello oro">★ 4,8 en Google · 132 reseñas</span>
+    <span class="sello oro">★ 4,8 en Google · 132 reseñas (ejemplo)</span>
     <span class="sello">Atendiendo desde 2016</span>
     <span class="sello">Domicilios el mismo día</span>
     <span class="sello">Urgencias sin cita</span>
@@ -303,7 +309,7 @@ h2{font-size:28px;margin-bottom:16px}
 
 <section class="seccion"><div class="wrap">
   <div class="rotulo">Lo que dicen</div>
-  <h2>Reseñas en Google</h2>
+  <h2>Reseñas en Google (de ejemplo)</h2>
   <div class="resena"><div class="est">★★★★★</div><p>Llevé a mi gato de urgencia un domingo y lo atendieron de una. Muy claros con lo que tenía y con el costo.</p><b>Diana M. · hace 2 semanas</b></div>
   <div class="resena"><div class="est">★★★★★</div><p>El domicilio del alimento llegó el mismo día. Ya es la tercera vez que pido y siempre cumplen.</p><b>Andrés P. · hace 1 mes</b></div>
   <div class="resena"><div class="est">★★★★★</div><p>Le abrieron el carné de vacunas a mi perro en la misma cita y me pasaron el recordatorio de la siguiente dosis. Muy organizados.</p><b>Claudia R. · hace 1 mes</b></div>

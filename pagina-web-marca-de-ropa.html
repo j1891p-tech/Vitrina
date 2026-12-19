@@ -38,6 +38,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Space+Grotesk:wght@400;500;700&family=Space+Mono&display=swap" rel="stylesheet">
 <style>
+.nd{display:block;font-weight:700}
 :root{
   --papel:#EDE6D9;
   --tinta:#2E2A24;
@@ -50,7 +51,8 @@
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--papel);color:var(--tinta);font-family:'Space Grotesk',system-ui,sans-serif;font-size:16.5px;line-height:1.55;-webkit-font-smoothing:antialiased;padding-bottom:76px}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 18px}
-h1,h2,h3{font-family:'Syne',sans-serif;font-weight:800;line-height:1.02;text-transform:uppercase;letter-spacing:-.01em}
+h1,h2,h3,
+.nd{font-family:'Syne',sans-serif;font-weight:800;line-height:1.02;text-transform:uppercase;letter-spacing:-.01em}
 a{color:inherit}
 .mono{font-family:'Space Mono',monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--humo)}
 .seccion{padding:32px 0}
@@ -59,8 +61,10 @@ a{color:inherit}
 /* cabezote */
 .top{padding:26px 0 24px}
 .marca{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
-.top h1{font-size:clamp(40px,13vw,74px);line-height:.88}
-.top h1 span{color:var(--rojo)}
+.top h1,
+.top .nd{font-size:clamp(40px,13vw,74px);line-height:.88}
+.top h1 span,
+.top .nd span{color:var(--rojo)}
 .reg{width:34px;height:34px;flex:none;position:relative}
 .reg::before,.reg::after{content:"";position:absolute;background:var(--borde)}
 .reg::before{left:16px;top:0;width:1.5px;height:34px}
@@ -138,16 +142,19 @@ a{color:inherit}
 .fija a{display:block;max-width:var(--max);margin:0 auto;text-align:center;text-decoration:none;background:var(--rojo);color:#FBF6EC;border-radius:12px;padding:13px;font-family:'Syne',sans-serif;font-weight:800;text-transform:uppercase;font-size:15px}
 :focus-visible{outline:3px solid var(--azul);outline-offset:2px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* SEO: el H1 dice qué se vende; el nombre del negocio de muestra queda como .nd */
+.h1-venta{display:inline;font:inherit;font-weight:700;margin:0;padding:0;letter-spacing:inherit;text-transform:none;color:inherit;line-height:inherit;background:none}
 </style>
 </head>
 <body>
-<div style="background:#26231E;color:#FBF8F2;font-size:12.5px;text-align:center;padding:8px 18px"><b>Ejemplo de página web para marcas que venden por redes, sin local.</b> Se personaliza con su negocio. <a href="https://vitrina.com.co/" style="color:inherit;text-decoration:underline">Vea cómo quedaría la suya →</a></div>
+<div style="background:#26231E;color:#FBF8F2;font-size:12.5px;text-align:center;padding:8px 18px"><h1 class="h1-venta">Página web para marca que vende por redes (ejemplo).</h1> Se personaliza con su negocio. <a href="https://vitrina.com.co/" style="color:inherit;text-decoration:underline">Vea cómo quedaría la suya →</a></div>
 
 <header class="top"><div class="wrap">
   <div class="marca">
     <div>
       <div class="mono">Tiraje corto · Hecho en Colombia</div>
-      <h1>Cru<span>do</span></h1>
+      <div class="nd">Cru<span>do</span></div>
     </div>
     <div class="reg" aria-hidden="true"></div>
   </div>

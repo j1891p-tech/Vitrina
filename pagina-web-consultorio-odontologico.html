@@ -36,6 +36,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
+.nd{display:block;font-weight:700}
 :root{--papel:#ECF0F5;--tinta:#232E3C;--suave:#5C6879;--acento:#3B5A80;
   --pastel:#D8E2EE;--marco:#C7D5E4;--marcotxt:#3C4E64;--carta:#F9FBFD;
   --max:840px;--r:18px}
@@ -43,7 +44,8 @@
 body{background:var(--papel);color:var(--tinta);font-family:'Public Sans',system-ui,sans-serif;
   font-size:16.5px;line-height:1.58;-webkit-font-smoothing:antialiased;padding-bottom:78px}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 18px}
-h1,h2,h3{font-family:'Outfit',system-ui,sans-serif;line-height:1.12}
+h1,h2,h3,
+.nd{font-family:'Outfit',system-ui,sans-serif;line-height:1.12}
 a{color:inherit}
 .rotulo{font-size:11.5px;letter-spacing:.15em;text-transform:uppercase;
   color:var(--acento);font-weight:700;margin-bottom:5px}
@@ -52,7 +54,8 @@ a{color:inherit}
 .apoyo{color:var(--suave);font-size:15.5px;max-width:48ch;margin-bottom:16px}
 
 .top{padding:28px 0 22px}
-.top h1{font-size:clamp(33px,9vw,50px);margin-bottom:8px}
+.top h1,
+.top .nd{font-size:clamp(33px,9vw,50px);margin-bottom:8px}
 .top .oficio{color:var(--suave);font-size:16.5px;max-width:40ch}
 .chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
 .chip{background:var(--pastel);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:600}
@@ -136,16 +139,19 @@ a{color:inherit}
   background:var(--acento);color:var(--carta);border-radius:12px;padding:13px;font-weight:700;font-size:15.5px}
 :focus-visible{outline:3px solid var(--acento);outline-offset:2px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* SEO: el H1 dice qué se vende; el nombre del negocio de muestra queda como .nd */
+.h1-venta{display:inline;font:inherit;font-weight:700;margin:0;padding:0;letter-spacing:inherit;text-transform:none;color:inherit;line-height:inherit;background:none}
 </style>
 </head>
 <body>
-<div style="background:#26231E;color:#FBF8F2;font-size:12.5px;text-align:center;padding:8px 18px"><b>Ejemplo de página web para consultorios odontológicos.</b> Se personaliza con su negocio. <a href="#suya" style="color:inherit;text-decoration:underline">Vea cómo quedaría la suya →</a></div>
+<div style="background:#26231E;color:#FBF8F2;font-size:12.5px;text-align:center;padding:8px 18px"><h1 class="h1-venta">Página web para consultorio odontológico (ejemplo).</h1> Se personaliza con su negocio. <a href="#suya" style="color:inherit;text-decoration:underline">Vea cómo quedaría la suya →</a></div>
 
 <header class="top"><div class="wrap">
   <div class="rotulo">Consultorio odontológico</div>
-  <h1>Dental El Roble</h1>
+  <div class="nd">Dental El Roble</div>
   <p class="oficio">Odontología general y estética para toda la familia. Urgencias el mismo día.</p>
-  <div class="chips"><span class="chip">Atendiendo desde 2014</span><span class="chip">4,9 en Google</span><span class="chip">Urgencias el mismo día</span></div>
+  <div class="chips"><span class="chip">Atendiendo desde 2014</span><span class="chip">4,9 en Google (ejemplo)</span><span class="chip">Urgencias el mismo día</span></div>
 </div></header>
 
 <section class="seccion"><div class="wrap">
@@ -225,7 +231,7 @@ a{color:inherit}
 
 <section class="seccion"><div class="wrap">
   <div class="rotulo">Lo que dicen</div>
-  <h2>Reseñas en Google</h2>
+  <h2>Reseñas en Google (de ejemplo)</h2>
   <div class="resenas"><div class="res"><div class="estrellas">★★★★★</div><p>Me explicaron el plan completo con precios antes de tocarme un diente. Eso lo agradezco.</p><small>Diego S.</small></div><div class="res"><div class="estrellas">★★★★★</div><p>Llegué un sábado con un dolor tremendo y me atendieron de una. Salí sin dolor.</p><small>Paula C.</small></div><div class="res"><div class="estrellas">★★★★★</div><p>Llevo a los dos niños desde hace tres años y ya ni se quejan de venir.</p><small>Marta L.</small></div></div>
 </div></section>
 
