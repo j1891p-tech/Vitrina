@@ -711,12 +711,7 @@ var MEDICION_GA = "G-RM3X2S880D";     // Vitrina · vitrina.com.co
   </div>
   <iframe id="vt-marco" title="Demo"></iframe>
   <div id="vt-cargando">Abriendo la demo…</div>
-  <div id="vt-falla">
-    <b>Esta demo todavía no está en la carpeta.</b>
-    <p>Falta el archivo <code id="vt-quefalta"></code>, al mismo nivel que
-       <code>index.html</code>. Si lo tiene con otro nombre, corra
-       <code>python revisar.py --arreglar</code>.</p>
-  </div>
+  <div id="vt-falla" role="alert"></div>
 </div>
 
 <script>
@@ -768,8 +763,16 @@ var MEDICION_GA = "G-RM3X2S880D";     // Vitrina · vitrina.com.co
         carga.style.display = 'none';
         marco.removeAttribute('src');
         marco.style.visibility = 'hidden';
-        document.getElementById('vt-quefalta').textContent = url;
+        /* El aviso se escribe solo cuando de verdad falla: asi los robots y las
+           IA que leen el HTML no ven un "error" que normalmente no existe. */
+        falla.textContent = '';
+        var t = document.createElement('b');
+        t.textContent = 'No pudimos abrir este ejemplo.';
+        var p = document.createElement('p');
+        p.textContent = 'Revise su conexión e intente de nuevo, o escríbanos por WhatsApp y se lo enviamos.';
+        falla.appendChild(t); falla.appendChild(p);
         falla.style.display = 'block';
+        if (window.console) console.warn('Vitrina: no se encontró la demo ' + url);
       });
     } else {
       marco.src = url;
