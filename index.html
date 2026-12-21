@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Diseño de páginas web para negocios y profesionales en Colombia | Vitrina</title>
-<meta name="description" content="Diseño de páginas web para hoteles, fincas, negocios y profesionales en pueblos y ciudades de Colombia. Un lugar propio en internet donde no se pierde lo que publica en redes. Su ficha de Google, sus redes y su WhatsApp en un solo enlace. Vea ejemplos funcionando.">
+<meta name="description" content="Diseño de páginas web para hoteles, fincas, negocios y profesionales en pueblos y ciudades de Colombia. Un lugar propio en internet donde no se pierde lo que publica en redes. Su ficha de Google, sus redes y su WhatsApp en un solo enlace, con 30 días de acompañamiento para que le lleguen clientes. Vea ejemplos funcionando.">
 <meta name="theme-color" content="#9A5B3F">
 
 <!-- Esta página es la portada: vive en la raíz del dominio. La puerta de
@@ -374,6 +374,21 @@ letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:2px 10
 @keyframes vt-acerca{from{transform:scale(1)}to{transform:scale(1.14)}}
 @keyframes vt-late{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
 @media(prefers-reduced-motion:reduce){.aviso.destacado,.aviso.destacado .foto img,.aviso .nuevo{animation:none}}
+
+/* Acompañamiento de 30 días */
+.semanas{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:720px){.semanas{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1040px){.semanas{grid-template-columns:repeat(4,1fr)}}
+.semana{background:var(--carta);border:1px solid var(--marco);border-radius:18px;padding:20px}
+.semana .cuando{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--acento);font-weight:600}
+.semana h3{font-size:20px;margin:6px 0}
+.semana p{font-size:15px;color:var(--suave)}
+.mueve{background:var(--pastel);border-radius:18px;padding:20px 22px;margin:0 0 18px;max-width:62ch}
+.mueve p{font-size:17px}
+.mueve b{color:var(--acento)}
+.nota-30{font-size:15px;color:var(--suave);margin-top:14px;max-width:62ch}
+
+@media(max-width:480px){.pestanas{flex-wrap:wrap;width:auto;border-radius:20px}.pestanas a{padding:8px 13px;font-size:13.5px}}
 </style>
 </head>
 <body>
@@ -382,6 +397,7 @@ letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:2px 10
   <nav class="pestanas" aria-label="Qué busca">
     <a class="activa" href="./" aria-current="page">Para su negocio</a>
     <a class="resalta ev" data-ev="pestana_profesional" href="perfil-profesional.html">Perfil profesional</a>
+    <a class="ev" data-ev="pestana_vision" href="vision.html">Visión</a>
   </nav>
   <p class="mono">Vitrina · diseño de páginas web para negocios y profesionales de toda Colombia</p>
   <h1>Su negocio, donde lo buscan</h1>
@@ -630,6 +646,19 @@ letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:2px 10
   </div>
 </div></section>
 
+<section class="seccion" id="acompanamiento"><div class="wrap">
+  <div class="rotulo">Lo que nos mueve</div>
+  <h2>No le entregamos una página: le ayudamos a conseguir clientes</h2>
+  <div class="mueve"><p>La página, la ficha de Google, sus redes y WhatsApp son <b>herramientas</b>. Lo que importa es que le escriban, le reserven y le compren. Por eso, después de publicar, <b>lo acompañamos 30 días</b> y le mostramos con números qué está funcionando.</p></div>
+  <div class="semanas">
+    <div class="semana"><div class="cuando">Semana 1</div><h3>Su ficha de Google al día</h3><p>Categorías, horario, servicios y fotos reales. Le dejamos un enlace para pedir reseñas a sus clientes.</p></div>
+    <div class="semana"><div class="cuando">Semana 2</div><h3>Sus redes conectadas</h3><p>Revisamos biografías, enlaces, imágenes y videos, y le damos ideas de publicaciones que lleven a su WhatsApp.</p></div>
+    <div class="semana"><div class="cuando">Semana 3</div><h3>WhatsApp que vende</h3><p>Mensaje de bienvenida, respuestas rápidas y catálogo, para que ningún interesado se quede sin respuesta.</p></div>
+    <div class="semana"><div class="cuando">Semana 4</div><h3>Le mostramos los números</h3><p>Cuántos lo buscaron, cuántos le escribieron y desde dónde. Con eso decidimos juntos qué sigue.</p></div>
+  </div>
+  <p class="nota-30">Incluido en el precio de su página. Durante el mes vamos corrigiendo lo que haga falta. Nadie puede garantizarle el primer lugar en Google; lo que sí le garantizamos es el trabajo bien hecho y números reales. <a href="vision.html" style="color:var(--acento);font-weight:600">Lea nuestra visión completa →</a></p>
+</div></section>
+
 <section class="seccion"><div class="wrap">
   <div class="rotulo">Qué recibe</div>
   <h2>Qué queda funcionando</h2>
@@ -638,6 +667,8 @@ letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:2px 10
       <h3>Lo que queda andando</h3>
       <p class="guia">Precio cerrado, acordado antes de empezar.</p>
       <p class="guia">Toque «¿Para qué sirve?» en cada punto.</p>
+      <div class="item-al"><div class="fila-i"><span><b>Acompañamiento de 30 días incluido</b><small>Ficha de Google, redes, WhatsApp y un informe con sus números</small></span><button class="porque" type="button" aria-expanded="false">¿Para qué sirve?</button></div>
+        <div class="leyenda" role="note">Publicar la página es el comienzo. Durante el primer mes <b>dejamos al día su ficha de Google</b>, revisamos sus redes, imágenes, enlaces y videos, ajustamos su WhatsApp para que responda y venda, y al final le entregamos un informe: <b>cuántos lo buscaron, cuántos le escribieron y desde dónde</b>. Va incluido en el precio.</div></div>
       <div class="item-al"><div class="fila-i"><span><b>Dominio propio incluido el primer año</b><small>sunegocio.com.co, a nombre de su negocio</small></span><button class="porque" type="button" aria-expanded="false">¿Para qué sirve?</button></div>
         <div class="leyenda" role="note">Es la dirección de su negocio en internet, como <b>hotelelroble.com.co</b>. Va en el aviso, en las tarjetas, en los domicilios y en la biografía de sus redes. Una red social es prestada: cambia las reglas o cierra la cuenta y usted pierde el lugar. <b>El dominio es suyo</b> y le dice al cliente que su negocio va en serio. Desde el segundo año entra en la <b>renovación anual</b>, junto con su página en línea y su autogestionador. Si no se renueva, el dominio se pierde y otro lo puede comprar.</div></div>
       <div class="item-al"><div class="fila-i"><span><b>Ficha de Google Mi Negocio</b><small>Si no la tiene, se crea y se configura. Si ya la tiene, se conecta y se deja al día</small></span><button class="porque" type="button" aria-expanded="false">¿Para qué sirve?</button></div>
@@ -659,7 +690,7 @@ letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:2px 10
       <div class="item-al"><div class="fila-i"><span><b>Guía de uso de las redes</b><small>Por escrito: qué publicar, cada cuánto y cómo enlazarlo a la página. No se cobra aparte</small></span><button class="porque" type="button" aria-expanded="false">¿Para qué sirve?</button></div>
         <div class="leyenda" role="note">Una guía corta con <b>qué publicar, cada cuánto y cómo llevar a la gente de las redes a su página</b> y de ahí a su WhatsApp.</div></div>
       <div class="tabla precios-neg">
-        <div class="linea"><span>Página para negocio<small>Catálogo de hasta 19 productos · dominio propio incluido el primer año</small></span><span>$590.000</span></div>
+        <div class="linea"><span>Página para negocio<small>Catálogo de hasta 19 productos · dominio propio el primer año · 30 días de acompañamiento</small></span><span>$590.000</span></div>
         <div class="linea"><span>Renovación anual<small>Dominio, página en línea y autogestionador un año más</small></span><span>$150.000</span></div>
         <div class="linea"><span>Correo corporativo, adicional<small>nombre@sunegocio.com.co</small></span><span>$80.000</span></div>
       </div>

@@ -229,6 +229,16 @@ display:grid;place-items:center;font-size:13px;font-weight:600}
 
 /* SEO: el H1 dice qué se vende; el nombre del negocio de muestra queda como .nd */
 .h1-venta{display:inline;font:inherit;font-weight:700;margin:0;padding:0;letter-spacing:inherit;text-transform:none;color:inherit;line-height:inherit;background:none}
+
+/* Caso real publicado en Vitrina */
+.caso-real{display:flex;align-items:center;gap:12px;max-width:var(--max);margin:12px auto 0;padding:10px 12px;background:var(--carta);
+border:1px solid var(--marco);border-radius:14px;text-decoration:none;color:var(--tinta)}
+.caso-real img{width:64px;height:52px;object-fit:cover;border-radius:9px;flex:none}
+.caso-real small{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--acento);font-weight:600}
+.caso-real b{font-size:15px;line-height:1.3}
+.caso-real .ir{margin-left:auto;font-weight:700;color:var(--acento);white-space:nowrap}
+.caso-wrap{padding:0 20px}
+.vitrina .caso{color:var(--carta);font-weight:600}
 </style>
 </head>
 <body>
@@ -237,6 +247,11 @@ display:grid;place-items:center;font-size:13px;font-weight:600}
   <span><h1 class="h1-venta">Página web para inmobiliaria (ejemplo).</h1> Se personaliza según su portafolio.</span>
   <a href="#suya">Vea cómo quedaría la suya →</a>
 </div></div>
+<div class="caso-wrap"><a class="caso-real ev" data-ev="caso_real" href="fusagasuga/apartamento-en-venta-la-serena/">
+  <img src="fusagasuga/apartamento-en-venta-la-serena/terraza-amplia.webp" width="470" height="325" alt="Terraza del apartamento en venta en La Serena, Fusagasugá">
+  <span><small>Caso real publicado en Vitrina</small><b>Apartamento en venta en La Serena, Fusagasugá</b></span>
+  <span class="ir">Ver →</span>
+</a></div>
 
 <header class="top"><div class="wrap">
   <div class="ident">
@@ -519,6 +534,7 @@ display:grid;place-items:center;font-size:13px;font-weight:600}
     <li>Captación de propietarios, que ningún portal le da</li>
     <li>Código QR para el aviso del inmueble y la vitrina de la oficina</li>
   </ul>
+  <p>¿Quiere ver uno real? <a class="caso ev" data-ev="caso_real_cierre" href="fusagasuga/apartamento-en-venta-la-serena/">Apartamento en venta en La Serena, Fusagasugá →</a></p>
   <a class="cta ev" data-ev="lead_vitrina" href="https://wa.me/573192493401?text=Buenas%2C%20vi%20la%20p%C3%A1gina%20de%20la%20inmobiliaria%20y%20quiero%20una%20para%20la%20m%C3%ADa" target="_blank" rel="noopener">Quiero la mía · escribir por WhatsApp</a>
    <p style="font-size:13px;opacity:.72;margin-top:12px"><a href="https://vitrina.com.co/" style="color:inherit">Ver los demás ejemplos en vitrina.com.co</a></p>
   <p class="fino">Le mostramos la suya armada antes de que decida.</p>
