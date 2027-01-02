@@ -133,14 +133,8 @@ h2{font-size:28px;margin-bottom:14px}
 <div class="fija"><a class="wa-ev" data-ev="barra_fija" href="https://wa.me/573192493401?text=Buenas%2C%20vi%20la%20visi%C3%B3n%20de%20Vitrina" target="_blank" rel="noopener">Escribir por WhatsApp</a></div>
 
 <script>
-var MEDICION_GA = "G-RM3X2S880D";
+var MEDICION_GA = "";     // ahora vive en medicion.js
 (function(){
-  var g=document.createElement('script'); g.async=true;
-  g.src='https://www.googletagmanager.com/gtag/js?id='+MEDICION_GA;
-  document.head.appendChild(g);
-  window.dataLayer=window.dataLayer||[];
-  window.gtag=function(){dataLayer.push(arguments)};
-  gtag('js', new Date()); gtag('config', MEDICION_GA);
   document.querySelectorAll('a.ev, a.wa-ev').forEach(function(a){
     a.addEventListener('click', function(){
       var n = a.dataset.ev || 'clic', lead = n === 'cierre' || n === 'barra_fija';
@@ -151,5 +145,6 @@ var MEDICION_GA = "G-RM3X2S880D";
 </script>
 <script>(function(){var g=document.querySelector('.cam');if(!g||matchMedia('(prefers-reduced-motion:reduce)').matches)return;var P=document.createElementNS('http://www.w3.org/2000/svg','path');P.setAttribute('d',g.dataset.ruta);var L=P.getTotalLength(),C=[].slice.call(g.children),v=false,t=0,u=0;function pon(){C.forEach(function(c,i){var q=P.getPointAtLength((t*72+L*(i*.25+.12))%L);c.setAttribute('transform','translate('+q.x.toFixed(1)+' '+q.y.toFixed(1)+')')})}
 function f(n){if(!v)return;t+=Math.min(.05,(n-u)/1000);u=n;pon();requestAnimationFrame(f)}new IntersectionObserver(function(e){var a=e[0].isIntersecting;e[0].target.classList.toggle('ve',a);if(a&&!v){v=true;u=performance.now();requestAnimationFrame(f)}v=a}).observe(g.closest('.pue'));pon()})();(function(){var f=document.querySelector('.fija');function b(){f.classList.toggle('sale',scrollY>Math.min(420,innerHeight*.35))}addEventListener('scroll',b,{passive:true});b()})();</script>
+<script src="/medicion.js"></script>
 </body>
 </html>

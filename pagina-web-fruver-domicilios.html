@@ -770,7 +770,6 @@ var PIXEL_META = "", MEDICION_GA = "";
     a.addEventListener('click', function(){
       var n = a.dataset.ev || 'clic';
       var lead = n === 'pedido_whatsapp' || n === 'pagar_tarjeta';
-      if(window.fbq) fbq('track', lead ? 'Purchase' : 'ViewContent', {content_name:n, source:ref});
       if(window.gtag) gtag('event', lead ? 'pedido' : 'interaccion', {metodo:n, origen:ref});
     });
   });
@@ -780,5 +779,6 @@ var PIXEL_META = "", MEDICION_GA = "";
 document.querySelectorAll('.cant .menos').forEach(function(b){ b.disabled = true });
 actualizar();
 </script>
+<script src="/medicion.js"></script>
 </body>
 </html>

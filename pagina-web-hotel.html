@@ -128,5 +128,6 @@ if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&'IntersectionObserver
   mag.classList.add('foto');new IntersectionObserver((e,ob)=>{if(e[0].isIntersecting){ob.disconnect();setTimeout(()=>{if(!mag.dataset.u)mag.classList.remove('foto')},1300)}},{threshold:.5}).observe(mag);
 }
 </script>
+<script src="/medicion.js"></script>
 </body>
 </html>

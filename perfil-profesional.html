@@ -214,14 +214,8 @@ body > section.seccion:nth-of-type(1){padding:26px 0 40px}body > section.seccion
 <div class="fija"><a class="wa-ev" data-ev="barra_fija" href="https://wa.me/573192493401?text=Buenas%2C%20vi%20el%20perfil%20profesional%20de%20Vitrina" target="_blank" rel="noopener">Escribir por WhatsApp</a></div>
 
 <script>
-var MEDICION_GA = "G-RM3X2S880D";
+var MEDICION_GA = "";     // ahora vive en medicion.js
 (function(){
-  var g=document.createElement('script'); g.async=true;
-  g.src='https://www.googletagmanager.com/gtag/js?id='+MEDICION_GA;
-  document.head.appendChild(g);
-  window.dataLayer=window.dataLayer||[];
-  window.gtag=function(){dataLayer.push(arguments)};
-  gtag('js', new Date()); gtag('config', MEDICION_GA);
   document.querySelectorAll('a.ev, a.wa-ev').forEach(function(a){
     a.addEventListener('click', function(){
       var n = a.dataset.ev || 'clic', lead = n === 'cierre' || n === 'barra_fija';
@@ -268,5 +262,6 @@ var pa=document.getElementById('pa'),alto=false;function ir(l){e.scrollTo({left:
 function turno(){if(!ver||alto||document.hidden||Date.now()<m)return;var i=(V.indexOf(e.scrollWidth>e.clientWidth+4?c():v)+1)%3;if(e.scrollWidth>e.clientWidth+4)ir(V[i]);else d(V[i])}
 pa.onclick=function(){alto=!alto;pa.setAttribute('aria-pressed',alto);pa.setAttribute('aria-label',alto?'Seguir el recorrido':'Parar el recorrido');if(!alto){m=0;turno()}};['touchstart','touchmove'].forEach(function(n){e.addEventListener(n,function(){m=Date.now()+8000},{passive:true})});setInterval(turno,5400)})();
 </script>
+<script src="/medicion.js"></script>
 </body>
 </html>

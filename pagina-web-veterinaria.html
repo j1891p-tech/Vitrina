@@ -97,8 +97,8 @@ a.vv:hover{background:rgba(127,127,127,.28)}a.vv:focus-visible{outline:3px solid
       dentro del mensaje de WhatsApp: así sabe qué anuncio trajo
       cada conversación, sin instalar nada más.
    ───────────────────────────────────────────────────────────── */
-var PIXEL_META = "";      // ej: "1234567890"
-var MEDICION_GA = "";     // ej: "G-XXXXXXX"
+var PIXEL_META = "";     // ahora vive en medicion.js
+var MEDICION_GA = "";     // ahora vive en medicion.js
 
 (function(){
   if(PIXEL_META){
@@ -160,7 +160,6 @@ var MEDICION_GA = "";     // ej: "G-XXXXXXX"
   document.querySelectorAll('a.ev, a.wa-ev').forEach(function(a){
     a.addEventListener('click', function(){
       var nombre = a.dataset.ev || 'clic';
-      if(window.fbq) fbq('track','Contact',{content_name:nombre, source:ref});
       if(window.gtag) gtag('event','contacto',{metodo:nombre, origen:ref});
     });
   });
@@ -188,5 +187,6 @@ var MEDICION_GA = "";     // ej: "G-XXXXXXX"
   }
 })();
 </script>
+<script src="/medicion.js"></script>
 </body>
 </html>

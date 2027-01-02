@@ -123,5 +123,6 @@ L.addEventListener('pointermove',e=>{const a=p.get(e.pointerId);if(!a)return;con
 const fin=e=>{if(e.type==='pointerup'&&p.size===1&&mov<8){const r=L.getBoundingClientRect();if(e.timeStamp-ult<320){z>1.2?ajustar():zoom(2.4,e.clientX-r.left,e.clientY-r.top);ult=0}else ult=e.timeStamp}p.delete(e.pointerId);d0=0};['pointerup','pointercancel'].forEach(v=>L.addEventListener(v,fin));addEventListener('resize',()=>{if(D.open)ajustar()})}
 
 })();</script>
+<script src="/medicion.js"></script>
 </body>
 </html>

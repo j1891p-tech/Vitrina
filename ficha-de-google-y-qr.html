@@ -563,8 +563,8 @@ body.vt-quieto{overflow:hidden}
    así sabe qué giro le está respondiendo antes de gastar más.
    La etiqueta del anuncio viaja dentro del mensaje de WhatsApp.
    ───────────────────────────────────────────────────────────── */
-var PIXEL_META = "";      // ej: "1234567890"
-var MEDICION_GA = "G-RM3X2S880D";     // Vitrina · vitrina.com.co
+var PIXEL_META = "";     // ahora vive en medicion.js
+var MEDICION_GA = "";     // ahora vive en medicion.js
 
 (function(){
   if(PIXEL_META){
@@ -605,7 +605,6 @@ var MEDICION_GA = "G-RM3X2S880D";     // Vitrina · vitrina.com.co
     a.addEventListener('click', function(){
       var nombre = a.dataset.ev || 'clic';
       var lead = nombre === 'cierre' || nombre === 'barra_fija';
-      if(window.fbq) fbq('track', lead ? 'Lead' : 'ViewContent', {content_name:nombre, source:ref});
       if(window.gtag) gtag('event', lead ? 'contacto' : 'abrir_demo', {metodo:nombre, origen:ref});
     });
   });
@@ -801,5 +800,6 @@ var MEDICION_GA = "G-RM3X2S880D";     // Vitrina · vitrina.com.co
   document.addEventListener('keydown', function(ev){ if (ev.key === 'Escape') cerrar(null); });
 })();
 </script>
+<script src="/medicion.js"></script>
 </body>
 </html>

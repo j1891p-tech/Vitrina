@@ -36,8 +36,8 @@ label{font-weight:600;font-size:15px;display:block;margin-bottom:5px}input{width
    así sabe qué giro le está respondiendo antes de gastar más.
    La etiqueta del anuncio viaja dentro del mensaje de WhatsApp.
    ───────────────────────────────────────────────────────────── */
-var PIXEL_META = "";      // ej: "1234567890"
-var MEDICION_GA = "G-RM3X2S880D";     // Vitrina · vitrina.com.co
+var PIXEL_META = "";     // ahora vive en medicion.js
+var MEDICION_GA = "";     // ahora vive en medicion.js
 
 (function(){
   if(PIXEL_META){
@@ -78,7 +78,6 @@ var MEDICION_GA = "G-RM3X2S880D";     // Vitrina · vitrina.com.co
     a.addEventListener('click', function(){
       var nombre = a.dataset.ev || 'clic';
       var lead = ['cabecera','lote'].indexOf(nombre) > -1 || nombre === 'barra_fija';
-      if(window.fbq) fbq('track', lead ? 'Lead' : 'ViewContent', {content_name:nombre, source:ref});
       if(window.gtag) gtag('event', lead ? 'contacto' : 'abrir_demo', {metodo:nombre, origen:ref});
     });
   });
@@ -98,6 +97,7 @@ function ev(n){if(window.gtag)gtag('event',n,{estilo:act,origen:ref})}
 es.addEventListener('click',function(e){var r=lo.getBoundingClientRect();corre(false);sig(e.clientX-r.left,e.clientY-r.top)});
 bs.forEach(function(b){b.addEventListener('click',function(){corre(false);pon(b.dataset.k)})});pa.addEventListener('click',function(){corre(!anda)});
 inp.addEventListener('input',function(){ajusta();enlace();if(!empezo){empezo=true;ev('escribe_nombre')}});
-wa.addEventListener('click',function(){ev('contacto');if(window.fbq)fbq('track','Lead',{content_name:'su_local',source:ref})});
+wa.addEventListener('click',function(){ev('contacto');});
 if(ref)q('.ot').href='./?ref='+encodeURIComponent(ref)+'#t-calle';
-capas[0].classList.add('ya');bs[0].setAttribute('aria-pressed','true');enlace();ajusta();document.fonts.ready.then(ajusta);Promise.all(K.map(function(k){return document.fonts.load("20px '"+k+"'")})).then(ajusta);addEventListener('resize',ajusta);corre(!quieto)})()</script></body></html>
+capas[0].classList.add('ya');bs[0].setAttribute('aria-pressed','true');enlace();ajusta();document.fonts.ready.then(ajusta);Promise.all(K.map(function(k){return document.fonts.load("20px '"+k+"'")})).then(ajusta);addEventListener('resize',ajusta);corre(!quieto)})()</script><script src="/medicion.js"></script>
+</body></html>
